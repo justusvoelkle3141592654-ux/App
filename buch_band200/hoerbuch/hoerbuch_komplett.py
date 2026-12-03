@@ -32,6 +32,12 @@ LAUTE = [
     ("Sky-Bar", "skˈaɪbaːɾ"),
     ("Pick-up", "pˈɪkap"),
     ("T-Shirt", "tˈiːʃœɾt"),
+    ("Hotelprojekts", "hotˈɛlproːjˌɛkts"),
+    ("Hotelprojekt", "hotˈɛlproːjˌɛkt"),
+    ("Hotelplan", "hotˈɛlplaːn"),
+    ("Hotels", "hotˈɛls"),
+    ("Hotel", "hotˈɛl"),
+    ("Plastikclip", "plˈastɪkklɪp"),
     ("Mrs.", "mˈɪsɪs"),
     ("Mr.", "mˈɪstɜ"),
     # Einzelwörter (optional mit Genitiv-s oder Apostroph)
