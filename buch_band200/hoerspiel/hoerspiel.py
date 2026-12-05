@@ -25,7 +25,24 @@ FIGUREN = {
     "BOB": ("Qwen Ethan", 0, 1.0, 1.0),
     "TITUS": ("xAI Leo", -0.5, 1.0, 1.0),
     "MATHILDA": ("Gradium Nele", -1.5, 0.95, 1.0),  # etwas tiefer und ernster
+    "DORSEY": ("xAI Leo", -3.0, 0.97, 1.0),  # rauer Fischer, deutlich tiefer als Titus
+    "PRICE": ("Speechify Henrik", 0, 1.0, 1.0),
+    "SANDOVAL": ("Speechify Henrik", -3.0, 0.96, 1.0),
+    "BRENNER": ("Speechify Henrik", 1.5, 1.0, 1.0),
+    "REYNOLDS": ("Smallest Max", 0, 1.0, 1.0),
+    "MALONE": ("Smallest Max", -2.0, 1.0, 1.0),
+    "GLORIA": ("Cartesia Alina", 0, 1.0, 1.0),
+    "SEKRETAERIN": ("Cartesia Alina", 1.5, 1.0, 1.0),
+    "RADIO": ("Cartesia Alina", 0, 1.0, 0.9),
+    "ORTEGA": ("Inworld Annika", -1.0, 0.95, 1.0),
+    "LAWSON": ("Inworld Annika", 1.0, 1.0, 1.0),
 }
+# Pausen (Sekunden)
+PAUSE_SATZ = 0.42        # nach . ! ? innerhalb einer Zeile
+PAUSE_DOPPELPUNKT = 0.28
+PAUSE_ERZ_ABSATZ = 0.65  # zwischen zwei Erzählerabsätzen
+PAUSE_WECHSEL = 0.38     # Sprecherwechsel
+PAUSE_GLEICH = 0.3
 STIMMEN = os.path.join(HIER, "stimmen")
 
 # Ziel-Lautheit (RMS der aktiven Anteile); Sprache = 0.12
@@ -81,7 +98,48 @@ def pegel(a, vol=1.0):
     return a / rms * 0.12 * vol
 
 
-def figur(rolle, n, zeile):
+def pausen_dehnen(a, text, minimum=PAUSE_SATZ):
+    """Die k längsten Sprechpausen (k = Satzenden in der Zeile) auf mindestens `minimum` verlängern."""
+    k = len(re.findall(r"[.!?…:](?=\s+\S)", text.strip()))
+    if k == 0 or len(a) < SR:
+        return a
+    fen = int(0.02 * SR)
+    env = np.sqrt(np.convolve(a ** 2, np.ones(fen) / fen, mode="same"))
+    still = env < max(0.004, np.max(env) * 0.03)
+    # zusammenhängende Stillen (nicht am Rand)
+    laeufe, i = [], 0
+    while i < len(still):
+        if still[i]:
+            j = i
+            while j < len(still) and still[j]:
+                j += 1
+            if i > 0 and j < len(still) and (j - i) > 0.06 * SR:
+                laeufe.append((j - i, i, j))
+            i = j
+        else:
+            i += 1
+    laeufe = sorted(laeufe, reverse=True)[:k]
+    stuecke, pos = [], 0
+    for laenge, i, j in sorted(laeufe, key=lambda x: x[1]):
+        stuecke.append(a[pos:j])
+        fehlt = int(minimum * SR) - laenge
+        if fehlt > 0:
+            stuecke.append(np.zeros(fehlt, np.float32))
+        pos = j
+    stuecke.append(a[pos:])
+    return np.concatenate(stuecke)
+
+
+def funk(a):
+    with tempfile.TemporaryDirectory() as d:
+        i, o = os.path.join(d, "i.wav"), os.path.join(d, "o.wav")
+        wf.write(i, SR, a)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", i, "-af",
+                        "highpass=f=450,lowpass=f=3200,acompressor=threshold=-25dB:ratio=6,volume=1.5", o], check=True)
+        return lade(o)
+
+
+def figur(rolle, n, zeile, text=""):
     _, ht, tempo, vol = FIGUREN[rolle]
     a = lade(os.path.join(STIMMEN, f"{n:02d}", f"{zeile:03d}.wav"))
     # Stille am Anfang/Ende kürzen
@@ -89,24 +147,63 @@ def figur(rolle, n, zeile):
     if len(idx):
         a = a[max(0, idx[0] - int(0.03 * SR)): idx[-1] + int(0.08 * SR)]
     a = tonhoehe(a, ht, tempo, "preserved")
+    a = pausen_dehnen(a, text)
+    if rolle == "RADIO":
+        a = funk(a)
     return pegel(fade(a, 0.01, 0.03), vol)
 
 
-def sprich(text):
-    modell, spk, ls = ERZAEHLER
-    ht, vol = 0, 1.0
-    v = stimme(modell)
-    cfg = SynthesisConfig(speaker_id=spk, length_scale=ls, noise_scale=0.6, noise_w_scale=0.8)
+def saetze(text):
+    """Text in Sätze teilen (nicht innerhalb von [[Lautschrift]]). Liefert (satz, pause_danach)."""
+    teile, puffer, tiefe = [], "", 0
+    i = 0
+    while i < len(text):
+        c = text[i]
+        puffer += c
+        if text.startswith("[[", i):
+            tiefe += 1
+        elif text.startswith("]]", i):
+            tiefe = max(0, tiefe - 1)
+        if tiefe == 0 and c in ".!?…:" and (i + 1 == len(text) or text[i + 1] == " "):
+            # Abkürzungen / Ziffern nicht trennen
+            wort = re.search(r"(\S+)$", puffer).group(1)
+            if not re.fullmatch(r"(Mr|Mrs|Dr|St|Nr|z\.B|bzw|ca|usw)\.|\d+\.", wort):
+                teile.append((puffer.strip(), PAUSE_DOPPELPUNKT if c == ":" else PAUSE_SATZ))
+                puffer = ""
+        i += 1
+    if puffer.strip():
+        teile.append((puffer.strip(), PAUSE_SATZ))
+    return [t for t in teile if re.search(r"\w", t[0])]
+
+
+def piper_wav(v, text, cfg):
     buf = io.BytesIO()
     with wave.open(buf, "wb") as w:
-        v.synthesize_wav(vorbereiten(text), w, syn_config=cfg)
+        v.synthesize_wav(text, w, syn_config=cfg)
     buf.seek(0)
     with wave.open(buf) as w:
         sr = w.getframerate()
         a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
     g = np.gcd(sr, SR)
     a = resample_poly(a, SR // g, sr // g).astype(np.float32)
-    return pegel(a, vol)
+    idx = np.nonzero(np.abs(a) > 0.006)[0]
+    if len(idx):
+        a = a[max(0, idx[0] - int(0.02 * SR)): idx[-1] + int(0.05 * SR)]
+    return a
+
+
+def sprich(text):
+    modell, spk, ls = ERZAEHLER
+    v = stimme(modell)
+    cfg = SynthesisConfig(speaker_id=spk, length_scale=ls, noise_scale=0.6, noise_w_scale=0.8)
+    stuecke = []
+    liste = saetze(vorbereiten(text))
+    for k, (satz, pause) in enumerate(liste):
+        stuecke.append(fade(piper_wav(v, satz, cfg), 0.005, 0.02))
+        if k < len(liste) - 1:
+            stuecke.append(np.zeros(int(pause * SR), np.float32))
+    a = np.concatenate(stuecke) if stuecke else np.zeros(SR // 10, np.float32)
+    return pegel(a, 1.0)
 
 
 def fade(a, ein=0.05, aus=0.05):
@@ -136,6 +233,18 @@ def loop(a, laenge, xf=1.5):
         out[pos:pos + len(t)] += t
         pos += len(seg) - n
     return out
+
+
+def veredeln(a):
+    with tempfile.TemporaryDirectory() as d:
+        i, o = os.path.join(d, "i.wav"), os.path.join(d, "o.wav")
+        wf.write(i, SR, a.astype(np.float32))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", i, "-af",
+                        "highpass=f=70,equalizer=f=250:t=q:w=1.2:g=-1.5,equalizer=f=3500:t=q:w=1.5:g=2,"
+                        "acompressor=threshold=-22dB:ratio=2.5:attack=8:release=120:makeup=1.6,"
+                        "alimiter=limit=0.9", "-c:a", "pcm_f32le", o], check=True)
+        b = lade(o)
+    return np.pad(b, (0, max(0, len(a) - len(b))))[:len(a)]
 
 
 class Spur:
@@ -194,9 +303,12 @@ def produziere(n):
                 a = sprich(rest)
             else:
                 nr += 1
-                a = figur(kopf, n, nr)
+                a = figur(kopf, n, nr, rest)
             if letzte_rolle is not None:
-                t += 0.3 if letzte_rolle != kopf else 0.15
+                if letzte_rolle == kopf == "ERZÄHLER":
+                    t += PAUSE_ERZ_ABSATZ
+                else:
+                    t += PAUSE_WECHSEL if letzte_rolle != kopf else PAUSE_GLEICH
             sprache.add(a, t)
             t += len(a) / SR
             letzte_rolle = kopf
@@ -214,6 +326,8 @@ def produziere(n):
     for x in (sprache, effekte, musik, atmo):
         x.a = np.pad(x.a, (0, L - len(x.a)))
     ende = max(ende, int(np.max(np.nonzero(np.abs(musik.a) + np.abs(effekte.a) > 1e-4)[0], initial=0)) + SR)
+    # Sprache veredeln: Trittschall weg, etwas Präsenz, sanfte Kompression
+    sprache.a = veredeln(sprache.a)
     # Stereo: Sprache mittig, Atmo/Effekte leicht breiter (kleine Verzögerung rechts)
     d = int(0.012 * SR)
     breit = atmo.a + effekte.a * 0.5
@@ -226,7 +340,7 @@ def produziere(n):
     wf.write(tmp, SR, (st * 32767).astype(np.int16))
     mp3 = os.path.join(OUT, f"Hoerspiel_Kapitel_{n:02d}.mp3")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-af", "loudnorm=I=-16:TP=-1.5",
-                    "-ar", "44100", "-b:a", "192k", mp3], check=True)
+                    "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "256k", mp3], check=True)
     os.remove(tmp)
     print("fertig", mp3, round(ende / SR / 60, 1), "min", flush=True)
 

@@ -24,8 +24,12 @@ def lade(p, sr=24000):
     return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
 
 
+ERSATZ = {"mr": "mister", "mrs": "missis", "ms": "miss"}
+
+
 def norm(w):
-    return re.sub(r"[^a-zäöüß0-9]", "", w.lower())
+    w = re.sub(r"[^a-zäöüß0-9]", "", w.lower())
+    return ERSATZ.get(w, w)
 
 
 def zerlegen(stapel, wav):
@@ -71,18 +75,19 @@ def zerlegen(stapel, wav):
         teil = env[e:s]
         schnitte.append(e + int(np.argmin(teil)) if len(teil) else e)
     schnitte.append(len(a))
-    out = os.path.join(HIER, "stimmen", f"{stapel['kapitel']:02d}")
-    os.makedirs(out, exist_ok=True)
+    kap = stapel["kapitel"] if isinstance(stapel["kapitel"], list) else [stapel["kapitel"]] * n
     ergebnis = []
     for i in range(n):
         if schnitte[i] is None or schnitte[i + 1] is None:
-            ergebnis.append((stapel["nummern"][i], 0.0)); continue
+            ergebnis.append((f"{kap[i]:02d}/{stapel['nummern'][i]:03d}", 0.0)); continue
         stueck = a[schnitte[i]:schnitte[i + 1]]
         # Qualität: Wörter dieser Zeile, die gefunden wurden
         r_i = [j for j in range(len(ref)) if zei[j] == i]
         gef = sum(1 for j in r_i if j in zuord) / max(1, len(r_i))
+        out = os.path.join(HIER, "stimmen", f"{kap[i]:02d}")
+        os.makedirs(out, exist_ok=True)
         wf.write(os.path.join(out, f"{stapel['nummern'][i]:03d}.wav"), sr, (stueck * 32767).astype(np.int16))
-        ergebnis.append((stapel["nummern"][i], round(gef, 2)))
+        ergebnis.append((f"{kap[i]:02d}/{stapel['nummern'][i]:03d}", round(gef, 2)))
     return ergebnis
 
 
@@ -91,4 +96,4 @@ if __name__ == "__main__":
     for j, w in zip(args[0::2], args[1::2]):
         st = json.load(open(j))
         for nr, q in zerlegen(st, w):
-            print(st["kapitel"], st["rolle"], nr, q, flush=True)
+            print(os.path.basename(j), nr, q, flush=True)
