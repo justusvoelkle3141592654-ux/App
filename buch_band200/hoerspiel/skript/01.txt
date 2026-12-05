@@ -1,0 +1,137 @@
+# Licht im Sturm
+MUSIK: titel
+ERZÄHLER: Die drei Fragezeichen Kids. Das Licht der Pelikanspitze. Kapitel eins: Licht im Sturm.
+MUSIK: uebergang
+ATMO: hof_wind
+ERZÄHLER: Rocky Beach, am späten Nachmittag. Ein warmer Wind lässt die Palmen an der Uferstraße rascheln. Über dem Pazifik wird der Himmel gelb wie altes Papier, und vom Meer schiebt sich eine dunkle Wolkenwand heran. Auf dem Hof des Gebrauchtwarencenters T. Jonas stehen drei Jungen und blicken aufs Wasser.
+PETER: Das gibt was. Mein Vater hat heute Morgen gesagt, der Wetterbericht meldet den stärksten Sommersturm seit Jahren.
+BOB: Dein Vater sagt das bei jedem zweiten Gewitter.
+JUSTUS: Diesmal hat er recht. Der Luftdruck ist seit dem Mittag gefallen. Die Möwen fliegen landeinwärts. Und Tante Mathilda hat alle Wäscheleinen abgehängt. Wenn Tante Mathilda die Wäsche reinholt, dann kommt ein Sturm. Das ist zuverlässiger als jeder Wetterbericht.
+PETER: Na, wenn das so ist.
+SFX: papier_blaettern
+BOB: Hört euch das an. In meinem Heft über Schiffswracks steht, dass vor unserer Küste in den letzten zweihundert Jahren mehr als hundert Schiffe gesunken sind. Die meisten bei Sturm. Wegen der Riffe, die bei Flut unter Wasser liegen. Man sieht sie nicht, bis es zu spät ist.
+JUSTUS: Deshalb hat man ja die Leuchttürme gebaut. Damit die Kapitäne bei Nacht wissen, wo die Küste gefährlich ist.
+PETER: Und was ist mit den Schiffen, die trotzdem gesunken sind? Liegen die alle noch da unten?
+BOB: Manche schon. Taucher suchen immer noch nach alten Wracks. Manchmal finden sie Kanonenkugeln, Flaschen oder Teile vom Rumpf. Und ganz selten etwas Wertvolles.
+PETER: Einen Schatz?
+BOB: Das steht hier nicht. Hier steht nur, dass das Meer die meisten Geheimnisse für sich behält.
+JUSTUS: Das klingt wie ein Satz, den sich jemand für ein Heft ausgedacht hat, das er auf dem Flohmarkt verkaufen will.
+ERZÄHLER: Die Ferien hatten vor einer Woche begonnen, und bisher war nichts passiert. Keine verschwundenen Hunde, keine rätselhaften Briefe, keine geheimnisvollen Fremden. Justus hatte schon zweimal gesagt, dass sein Verstand einzurosten drohe wie eine Fahrradkette im Regen.
+SFX: lkw_ankunft
+ERZÄHLER: Da bog der alte Lastwagen von Onkel Titus um die Ecke und rumpelte durch das große Tor auf den Hof. Die Ladefläche war hoch beladen.
+SFX: autotuer
+TITUS: Jungs! Ihr werdet nicht glauben, was ich heute erwischt habe!
+SFX: tuer_auf
+MATHILDA: Titus Jonas! Was hast du jetzt schon wieder gekauft? Wir haben keinen Platz mehr. Wir haben noch drei Badewannen vom letzten Monat!
+TITUS: Aber Mathilda, das hier ist etwas ganz Besonderes. Das ist der Nachlass von Ezra Hollister.
+JUSTUS: Ezra Hollister? Der alte Leuchtturmwärter von der Pelikanspitze?
+TITUS: Genau der. Er ist ja vor drei Monaten gestorben, mit vierundachtzig Jahren. Er hat bis zuletzt in dem kleinen Wärterhaus neben dem Leuchtturm gewohnt. Jetzt hat seine Nichte das Haus ausgeräumt. Sie kommt aus San Francisco und will so schnell wie möglich wieder zurück. Sie hat mir alles verkauft, was sie nicht behalten wollte. Für einen sehr guten Preis!
+MATHILDA: Natürlich für einen sehr guten Preis. Für einen Haufen alter Möbel, die keiner haben will.
+SFX: abladen
+ERZÄHLER: Die drei Jungen halfen beim Abladen. Ein Schaukelstuhl, ein runder Tisch, eine Kommode. Ein Steuerrad aus dunklem Holz. Ein ausgestopfter Pelikan, dem ein Auge fehlte. Und ganz zuletzt, ganz hinten unter der Plane, eine große, schwere Kiste.
+SFX: kiste_absetzen
+PETER: Uff! Ist die schwer!
+BOB: Eine echte Seemannskiste. Da steht etwas auf dem Deckel. E. Hollister.
+JUSTUS: Und abgeschlossen. Onkel Titus, hat die Nichte dir einen Schlüssel dafür gegeben?
+TITUS: Nein. Sie sagte, sie habe ihn nicht gefunden. Sie wollte die Kiste erst gar nicht verkaufen, aber dann meinte sie, sie habe keinen Platz im Auto. Ich soll sie aufbrechen, wenn ich will.
+ATMO: sturm_beginn
+SFX: donner_fern
+MATHILDA: Alles unter das Vordach! Schnell, bevor alles nass wird! Und ihr drei bleibt zum Abendessen. Bei dem Wetter fährt mir keiner mit dem Fahrrad nach Hause. Ich rufe eure Eltern an.
+ERZÄHLER: Niemand widersprach. Erstens, weil man Tante Mathilda nicht widersprach. Und zweitens, weil es bei Tante Mathilda an Sturmabenden immer Kirschkuchen gab.
+ERZÄHLER: Es dauerte fast eine halbe Stunde, bis alles im Trockenen stand. Die Seemannskiste stellten sie ganz hinten an die Wand der Werkstatt, neben die Hobelbank von Onkel Titus. Als Letztes trug Bob den ausgestopften Pelikan herein.
+BOB: Der guckt komisch.
+PETER: Der guckt so, weil er seit fünfzig Jahren tot ist. Da würdest du auch komisch gucken.
+ERZÄHLER: Justus betrachtete die Kiste noch einen Moment. Was mochte ein alter Leuchtturmwärter darin aufbewahrt haben?
+JUSTUS: Morgen. Morgen öffnen wir dich.
+MUSIK: uebergang
+ATMO: kueche_sturm
+SFX: geschirr
+ERZÄHLER: Das Abendessen war laut und gemütlich. Draußen heulte der Wind um das Haus, und der Regen trommelte gegen die Fenster.
+SFX: tonne_rollt
+PETER: Was war das?
+JUSTUS: Nur eine leere Regentonne. Der Wind hat sie umgeworfen.
+TITUS: Ein seltsamer Mann war das, der alte Ezra. Ich habe ihn ein paarmal getroffen, als er hier alte Seile verkauft hat. Hat kaum geredet. Aber wenn man ihn nach dem Meer gefragt hat, dann konnte er stundenlang erzählen. Von Stürmen und Schiffen und Wracks. Er hat fast vierzig Jahre lang den Leuchtturm betreut, bis der 1998 abgeschaltet wurde. Seitdem steht der Turm leer.
+BOB: Warum hat man ihn abgeschaltet?
+JUSTUS: Weil die Schiffe heute alle mit Satelliten navigieren. Leuchttürme sind für die moderne Seefahrt kaum noch nötig. Viele sind inzwischen Museen oder Ferienwohnungen.
+TITUS: Oder sie sollen abgerissen werden. Ein Bauunternehmer aus Los Angeles will das ganze Gelände an der Pelikanspitze kaufen und dort ein Hotel bauen. Malone heißt der Mann. Victor Malone. Der alte Ezra hat sich mit Händen und Füßen dagegen gewehrt. Jetzt, wo er tot ist ...
+MATHILDA: Das wäre aber schade. Der Leuchtturm gehört doch zu Rocky Beach wie der Pier und die Möwen. Ich bin als Kind einmal mit meinem Vater zur Pelikanspitze gewandert. Damals hat der alte Ezra uns sogar die Treppe hinaufgelassen. Hundertzwölf Stufen.
+JUSTUS: Du warst oben im Leuchtturm?
+MATHILDA: Ja, stell dir vor, Justus. Auch deine Tante war einmal jung. Er hat uns die große Lampe gezeigt und die Linsen. Und er hat gesagt, ein Leuchtturmwärter dürfe niemals schlafen, wenn Nebel kommt. Weil dann die Schiffe auf ihn angewiesen sind.
+PETER: Hat er auch erzählt, ob es dort spukt?
+MATHILDA: Peter Shaw! Es gibt keine Gespenster. Iss deinen Kuchen.
+MUSIK: uebergang
+ATMO: dachzimmer_sturm
+ERZÄHLER: Nach dem Essen durften die drei in Justus' Zimmer unter dem Dach. Das kleine Fenster zeigte nach Westen, zum Meer hin. An klaren Tagen konnte man von hier aus bis zu den Klippen blicken, auf denen der alte Leuchtturm stand. Heute sah man nur Regen und Dunkelheit.
+SFX: donner_nah
+PETER: Vier Sekunden. Das Gewitter ist ungefähr anderthalb Kilometer entfernt.
+BOB: Kommt näher.
+JUSTUS: Kollegen. Kommt mal her. Schnell.
+MUSIK: spannung
+ERZÄHLER: Justus zeigte hinaus in die Dunkelheit, nach Westen, dorthin, wo die Pelikanspitze lag. Zuerst sahen sie nichts als Regen. Dann sahen sie es. Ein Licht. Ganz oben auf den Klippen, dort, wo der Leuchtturm stand. Es blinkte. Kurz, kurz, lang. Eine Pause. Dann wieder kurz, lang, kurz, kurz.
+PETER: Das ... das ist der Leuchtturm! Aber der ist doch abgeschaltet! Seit über zwanzig Jahren!
+JUSTUS: Das ist nicht das richtige Leuchtfeuer. Ein Leuchtturm hat ein festes Muster. Das da ist viel schwächer. Und es blinkt unregelmäßig. Als würde jemand mit einer Lampe Zeichen geben.
+BOB: Morsezeichen? Kurz, lang, kurz, kurz ... Justus, kannst du das lesen?
+JUSTUS: Ich kenne das Morsealphabet nur teilweise. Kurz, lang, kurz, kurz ist ein L. Aber der Regen ist zu dicht. Ich sehe nicht jedes Zeichen.
+ERZÄHLER: Das Licht blinkte noch eine Weile, mal schneller, mal langsamer. Dann war es plötzlich weg. Die Klippen lagen wieder in völliger Dunkelheit.
+PETER: Okay. Das ist unheimlich. Wer klettert denn mitten in einem Sturm auf einen alten Leuchtturm?
+JUSTUS: Jemand, der einen sehr guten Grund dafür hat. Und der nicht gesehen werden will.
+PETER: Vielleicht ein Geist.
+BOB: Zweiundzwanzig Uhr zwölf. Ich schreibe das auf.
+SFX: schreiben
+MUSIK: uebergang
+ATMO: nacht_regen
+ERZÄHLER: Später in der Nacht. Peter und Bob schliefen längst. Der Sturm hatte nachgelassen, der Regen fiel jetzt gleichmäßig und ruhig. Justus lag wach. Und dann hörte er es.
+SFX: metall_klicken
+ERZÄHLER: Ein Klappern. Metall auf Metall. Es kam von unten, vom Hof. Justus schlich zum Fenster. Unter dem Vordach der Werkstatt bewegte sich ein Lichtkegel. Er glitt über den Schaukelstuhl, über die Kommode, über den ausgestopften Pelikan. Und dann blieb er hängen. Bei der Seemannskiste.
+JUSTUS: Peter! Bob! Aufwachen! Da ist jemand auf dem Hof!
+SFX: kopf_stoss
+PETER: Au! Was ist los?
+JUSTUS: Ein Einbrecher. Unten an der Werkstatt. Er will an Ezras Kiste!
+SFX: schritte_treppe
+SFX: tuer_auf
+ATMO: hof_regen_nacht
+ERZÄHLER: Die drei huschten die Treppe hinunter. Justus nahm die große Stabtaschenlampe von Onkel Titus vom Haken. Leise öffneten sie die Hintertür. Der Regen schlug ihnen ins Gesicht. Hinter einem Stapel alter Autoreifen duckten sie sich. Vor der Seemannskiste kniete eine Gestalt in einem langen Regenmantel, den Hut tief ins Gesicht gezogen.
+SFX: metall_klicken
+BOB: Der versucht, das Schloss aufzubrechen.
+PETER: Was machen wir? Sollen wir Onkel Titus wecken?
+JUSTUS: Bis wir ihn geweckt haben, ist der Kerl mit der Kiste über alle Berge. Wir überraschen ihn. Wenn ich die Taschenlampe einschalte, schreit ihr so laut ihr könnt.
+PETER: Schreien? Das ist der ganze Plan?
+JUSTUS: Ein Einbrecher will vor allem eins: nicht gesehen werden. Wenn er Licht und Lärm bemerkt, wird er fliehen.
+PETER: Und wenn nicht?
+SFX: lampe_klick
+JUSTUS: Halt! Stehen bleiben!
+PETER: Hilfe! Einbrecher! Polizei!
+BOB: Onkel Titus!
+MUSIK: verfolgung
+SFX: rennen
+ERZÄHLER: Die Gestalt fuhr herum, riss einen Arm vor das Gesicht und rannte los. Zwischen den Stapeln alter Möbel hindurch, nach hinten zum Zaun.
+PETER: Hinterher!
+SFX: zaun
+ERZÄHLER: Peter war der schnellste Läufer der ganzen Schule. Aber der Schrottplatz war bei Nacht und Regen ein Labyrinth. Als er den Zaun erreichte, war der Fremde schon drüben.
+SFX: auto_weg
+PETER: Weg. Über den Zaun. Er hatte ein Auto da hinten an der Straße stehen.
+JUSTUS: Hast du das Auto gesehen?
+PETER: Nur gehört. Es war zu dunkel.
+SFX: tuer_auf
+TITUS: Was ist hier los? Wer schreit hier mitten in der Nacht nach der Polizei?
+ERZÄHLER: Die Jungen erklärten alles, so schnell sie konnten. Die Seemannskiste stand noch an ihrem Platz. Das Vorhängeschloss war zerkratzt, aber es hatte gehalten.
+SFX: klopfen_holz
+TITUS: Gute, alte Wertarbeit. Das kriegt man nicht so leicht auf.
+MATHILDA: Aber warum wollte jemand ausgerechnet diese Kiste? Hier stehen doch so viele andere Sachen.
+JUSTUS: Genau das ist die entscheidende Frage. Seht euch das Schloss an. Die Kratzer sind fein und gleichmäßig. Ein gewöhnlicher Dieb hätte den Riegel mit einer Brechstange abgerissen. Dieser hier wollte das Schloss öffnen, ohne dass man es hinterher merkt.
+BOB: Damit niemand bemerkt, dass etwas fehlt.
+JUSTUS: Genau. Er wollte nicht die ganze Kiste. Er wollte etwas, das darin ist. Moment. Da liegt etwas. Ein Handschuh. Ein dünner, weißer Baumwollhandschuh.
+BOB: Den muss er verloren haben, als er weggerannt ist.
+JUSTUS: Oder als er am Schloss gearbeitet hat. Mit so einem dünnen Handschuh hinterlässt man keine Fingerabdrücke. Und man kann trotzdem feine Arbeiten erledigen.
+PETER: Na wunderbar. Ein Einbrecher mit Kellnerhandschuhen.
+TITUS: So. Die Kiste kommt ins Haus, direkt neben mein Schlafzimmer. Hier holt sie keiner mehr weg. Und jetzt alle ins Bett!
+MUSIK: uebergang
+ATMO: nacht_regen
+ERZÄHLER: Aber an Schlaf war nicht mehr zu denken. Im Schein von Bobs Taschenlampe saßen die drei auf ihren Schlafsäcken, und Justus drehte den weißen Handschuh langsam zwischen den Fingern.
+JUSTUS: Fassen wir zusammen. Um zweiundzwanzig Uhr zwölf gibt jemand im verlassenen Leuchtturm an der Pelikanspitze Lichtzeichen. Kaum drei Stunden später versucht jemand, ausgerechnet die Kiste des verstorbenen Leuchtturmwärters zu stehlen. Kollegen, ich glaube nicht, dass das zwei verschiedene Geschichten sind.
+BOB: Du meinst, das hängt zusammen?
+JUSTUS: Ich bin mir sogar ziemlich sicher.
+PETER: Ich wusste es. Eine Woche Ferien ohne einen einzigen Fall. Das war einfach zu schön, um wahr zu sein.
+JUSTUS: Freu dich, Peter. Die drei Detektive haben einen neuen Fall.
+ATMO: aus
+MUSIK: ende
