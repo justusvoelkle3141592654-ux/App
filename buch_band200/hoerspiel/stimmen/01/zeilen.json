@@ -1,0 +1,372 @@
+[
+ {
+  "id": 1,
+  "rolle": "PETER",
+  "text": "Das gibt was. Mein Vater hat heute Morgen gesagt, der Wetterbericht meldet den stärksten Sommersturm seit Jahren."
+ },
+ {
+  "id": 2,
+  "rolle": "BOB",
+  "text": "Dein Vater sagt das bei jedem zweiten Gewitter."
+ },
+ {
+  "id": 3,
+  "rolle": "JUSTUS",
+  "text": "Diesmal hat er recht. Der Luftdruck ist seit dem Mittag gefallen. Die Möwen fliegen landeinwärts. Und Tante Mathilda hat alle Wäscheleinen abgehängt. Wenn Tante Mathilda die Wäsche reinholt, dann kommt ein Sturm. Das ist zuverlässiger als jeder Wetterbericht."
+ },
+ {
+  "id": 4,
+  "rolle": "PETER",
+  "text": "Na, wenn das so ist."
+ },
+ {
+  "id": 5,
+  "rolle": "BOB",
+  "text": "Hört euch das an. Hier steht, dass vor unserer Küste in den letzten zweihundert Jahren mehr als hundert Schiffe gesunken sind. Die meisten bei Sturm. Wegen der Riffe, die bei Flut unter Wasser liegen."
+ },
+ {
+  "id": 6,
+  "rolle": "JUSTUS",
+  "text": "Deshalb hat man ja die Leuchttürme gebaut. Damit die Kapitäne bei Nacht wissen, wo die Küste gefährlich ist."
+ },
+ {
+  "id": 7,
+  "rolle": "PETER",
+  "text": "Und was ist mit den Schiffen, die trotzdem gesunken sind? Liegen die alle noch da unten?"
+ },
+ {
+  "id": 8,
+  "rolle": "BOB",
+  "text": "Manche schon. Taucher suchen immer noch nach alten Wracks. Und ganz selten finden sie etwas Wertvolles."
+ },
+ {
+  "id": 9,
+  "rolle": "PETER",
+  "text": "Einen Schatz?"
+ },
+ {
+  "id": 10,
+  "rolle": "BOB",
+  "text": "Das steht hier nicht. Hier steht nur, dass das Meer die meisten Geheimnisse für sich behält."
+ },
+ {
+  "id": 11,
+  "rolle": "JUSTUS",
+  "text": "Das klingt wie ein Satz, den sich jemand für ein Heft ausgedacht hat, das er auf dem Flohmarkt verkaufen will."
+ },
+ {
+  "id": 12,
+  "rolle": "TITUS",
+  "text": "Jungs! Ihr werdet nicht glauben, was ich heute erwischt habe!"
+ },
+ {
+  "id": 13,
+  "rolle": "MATHILDA",
+  "text": "Titus Jonas! Was hast du jetzt schon wieder gekauft? Wir haben keinen Platz mehr. Wir haben noch drei Badewannen vom letzten Monat!"
+ },
+ {
+  "id": 14,
+  "rolle": "TITUS",
+  "text": "Aber Mathilda, das hier ist etwas ganz Besonderes. Das ist der Nachlass von Ezra Hollister."
+ },
+ {
+  "id": 15,
+  "rolle": "JUSTUS",
+  "text": "Ezra Hollister? Der alte Leuchtturmwärter von der Pelikanspitze?"
+ },
+ {
+  "id": 16,
+  "rolle": "TITUS",
+  "text": "Genau der. Er ist ja vor drei Monaten gestorben, mit vierundachtzig Jahren. Jetzt hat seine Nichte das Wärterhaus ausgeräumt. Sie kommt aus San Francisco und will so schnell wie möglich wieder zurück. Sie hat mir alles verkauft, was sie nicht behalten wollte. Für einen sehr guten Preis!"
+ },
+ {
+  "id": 17,
+  "rolle": "MATHILDA",
+  "text": "Natürlich für einen sehr guten Preis. Für einen Haufen alter Möbel, die keiner haben will."
+ },
+ {
+  "id": 18,
+  "rolle": "BOB",
+  "text": "Eine echte Seemannskiste."
+ },
+ {
+  "id": 19,
+  "rolle": "JUSTUS",
+  "text": "Und abgeschlossen. Onkel Titus, hat die Nichte dir einen Schlüssel dafür gegeben?"
+ },
+ {
+  "id": 20,
+  "rolle": "TITUS",
+  "text": "Nein. Sie sagte, sie habe ihn nicht gefunden. Ich soll sie aufbrechen, wenn ich will."
+ },
+ {
+  "id": 21,
+  "rolle": "MATHILDA",
+  "text": "Alles unter das Vordach! Schnell, bevor alles nass wird! Und ihr drei bleibt zum Abendessen. Bei dem Wetter fährt mir keiner mit dem Fahrrad nach Hause."
+ },
+ {
+  "id": 22,
+  "rolle": "BOB",
+  "text": "Der guckt komisch."
+ },
+ {
+  "id": 23,
+  "rolle": "PETER",
+  "text": "Der guckt so, weil er seit fünfzig Jahren tot ist. Da würdest du auch komisch gucken."
+ },
+ {
+  "id": 24,
+  "rolle": "JUSTUS",
+  "text": "Morgen. Morgen öffnen wir dich."
+ },
+ {
+  "id": 25,
+  "rolle": "TITUS",
+  "text": "Ein seltsamer Mann war das. Ich habe ihn ein paarmal getroffen, als er hier alte Seile verkauft hat. Hat kaum geredet. Aber wenn man ihn nach dem Meer gefragt hat, dann konnte er stundenlang erzählen. Er hat fast vierzig Jahre lang den Leuchtturm betreut, bis der neunzehnhundertachtundneunzig abgeschaltet wurde. Seitdem steht der Turm leer."
+ },
+ {
+  "id": 26,
+  "rolle": "BOB",
+  "text": "Warum hat man ihn abgeschaltet?"
+ },
+ {
+  "id": 27,
+  "rolle": "JUSTUS",
+  "text": "Weil die Schiffe heute alle mit Satelliten navigieren. Leuchttürme sind für die moderne Seefahrt kaum noch nötig."
+ },
+ {
+  "id": 28,
+  "rolle": "TITUS",
+  "text": "Und jetzt soll er abgerissen werden. Ein Bauunternehmer aus Los Angeles will das ganze Gelände an der Pelikanspitze kaufen und dort ein Hotel bauen. Malone heißt der Mann. Victor Malone. Der alte Ezra hat sich mit Händen und Füßen dagegen gewehrt. Jetzt, wo er tot ist ..."
+ },
+ {
+  "id": 29,
+  "rolle": "MATHILDA",
+  "text": "Das wäre aber schade. Der Leuchtturm gehört doch zu Rocky Beach wie der Pier und die Möwen. Ich war als Kind einmal mit meinem Vater oben. Hundertzwölf Stufen. Der alte Ezra hat uns die große Lampe gezeigt und gesagt, ein Leuchtturmwärter dürfe niemals schlafen, wenn Nebel kommt."
+ },
+ {
+  "id": 30,
+  "rolle": "PETER",
+  "text": "Hat er auch erzählt, ob es dort spukt?"
+ },
+ {
+  "id": 31,
+  "rolle": "MATHILDA",
+  "text": "Peter Shaw. Es gibt keine Gespenster. Iss deinen Kuchen."
+ },
+ {
+  "id": 32,
+  "rolle": "PETER",
+  "text": "Vier Sekunden. Das Gewitter ist ungefähr anderthalb Kilometer entfernt."
+ },
+ {
+  "id": 33,
+  "rolle": "BOB",
+  "text": "Kommt näher."
+ },
+ {
+  "id": 34,
+  "rolle": "JUSTUS",
+  "text": "Kollegen. Kommt mal her. Schnell."
+ },
+ {
+  "id": 35,
+  "rolle": "PETER",
+  "text": "Das ... das ist der Leuchtturm! Aber der ist doch abgeschaltet! Seit über zwanzig Jahren!"
+ },
+ {
+  "id": 36,
+  "rolle": "JUSTUS",
+  "text": "Das ist nicht das richtige Leuchtfeuer. Das da ist viel schwächer. Und es blinkt unregelmäßig. Als würde jemand mit einer Lampe Zeichen geben."
+ },
+ {
+  "id": 37,
+  "rolle": "BOB",
+  "text": "Morsezeichen? Kurz, lang, kurz, kurz. Justus, kannst du das lesen?"
+ },
+ {
+  "id": 38,
+  "rolle": "JUSTUS",
+  "text": "Kurz, lang, kurz, kurz ist ein L. Aber der Regen ist zu dicht. Ich sehe nicht jedes Zeichen."
+ },
+ {
+  "id": 39,
+  "rolle": "PETER",
+  "text": "Okay. Das ist unheimlich. Wer klettert denn mitten in einem Sturm auf einen alten Leuchtturm?"
+ },
+ {
+  "id": 40,
+  "rolle": "JUSTUS",
+  "text": "Jemand, der einen sehr guten Grund dafür hat. Und der nicht gesehen werden will."
+ },
+ {
+  "id": 41,
+  "rolle": "PETER",
+  "text": "Vielleicht ein Geist."
+ },
+ {
+  "id": 42,
+  "rolle": "BOB",
+  "text": "Zweiundzwanzig Uhr zwölf. Ich schreibe das auf."
+ },
+ {
+  "id": 43,
+  "rolle": "JUSTUS",
+  "text": "Peter! Bob! Aufwachen! Da ist jemand auf dem Hof!"
+ },
+ {
+  "id": 44,
+  "rolle": "PETER",
+  "text": "Au! Was ist los?"
+ },
+ {
+  "id": 45,
+  "rolle": "JUSTUS",
+  "text": "Ein Einbrecher. Unten an der Werkstatt. Er will an Ezras Kiste!"
+ },
+ {
+  "id": 46,
+  "rolle": "BOB",
+  "text": "Der versucht, das Schloss aufzubrechen."
+ },
+ {
+  "id": 47,
+  "rolle": "PETER",
+  "text": "Was machen wir? Sollen wir Onkel Titus wecken?"
+ },
+ {
+  "id": 48,
+  "rolle": "JUSTUS",
+  "text": "Bis wir ihn geweckt haben, ist der Kerl mit der Kiste über alle Berge. Wir überraschen ihn. Wenn ich die Taschenlampe einschalte, schreit ihr so laut ihr könnt."
+ },
+ {
+  "id": 49,
+  "rolle": "PETER",
+  "text": "Schreien? Das ist der ganze Plan?"
+ },
+ {
+  "id": 50,
+  "rolle": "JUSTUS",
+  "text": "Ein Einbrecher will vor allem eins: nicht gesehen werden. Wenn er Licht und Lärm bemerkt, wird er fliehen."
+ },
+ {
+  "id": 51,
+  "rolle": "PETER",
+  "text": "Und wenn nicht?"
+ },
+ {
+  "id": 52,
+  "rolle": "JUSTUS",
+  "text": "Halt! Stehen bleiben!"
+ },
+ {
+  "id": 53,
+  "rolle": "PETER",
+  "text": "Hilfe! Einbrecher! Polizei!"
+ },
+ {
+  "id": 54,
+  "rolle": "BOB",
+  "text": "Onkel Titus! Onkel Titus!"
+ },
+ {
+  "id": 55,
+  "rolle": "PETER",
+  "text": "Los, schnell, hinterher!"
+ },
+ {
+  "id": 56,
+  "rolle": "PETER",
+  "text": "Weg. Über den Zaun. Er hatte ein Auto da hinten an der Straße stehen."
+ },
+ {
+  "id": 57,
+  "rolle": "JUSTUS",
+  "text": "Hast du das Auto gesehen?"
+ },
+ {
+  "id": 58,
+  "rolle": "PETER",
+  "text": "Nur gehört. Es war zu dunkel."
+ },
+ {
+  "id": 59,
+  "rolle": "TITUS",
+  "text": "Was ist hier los? Wer schreit hier mitten in der Nacht nach der Polizei?"
+ },
+ {
+  "id": 60,
+  "rolle": "TITUS",
+  "text": "Gute, alte Wertarbeit. Das kriegt man nicht so leicht auf."
+ },
+ {
+  "id": 61,
+  "rolle": "MATHILDA",
+  "text": "Aber warum wollte jemand ausgerechnet diese Kiste? Hier stehen doch so viele andere Sachen."
+ },
+ {
+  "id": 62,
+  "rolle": "JUSTUS",
+  "text": "Genau das ist die entscheidende Frage."
+ },
+ {
+  "id": 63,
+  "rolle": "JUSTUS",
+  "text": "Wer immer das war, er hatte Übung. Ein gewöhnlicher Dieb hätte den Riegel mit einer Brechstange abgerissen. Dieser hier wollte das Schloss öffnen, ohne dass man es hinterher merkt."
+ },
+ {
+  "id": 64,
+  "rolle": "BOB",
+  "text": "Damit niemand bemerkt, dass etwas fehlt."
+ },
+ {
+  "id": 65,
+  "rolle": "JUSTUS",
+  "text": "Genau. Er wollte nicht die ganze Kiste. Er wollte etwas, das darin ist."
+ },
+ {
+  "id": 66,
+  "rolle": "BOB",
+  "text": "Den muss er verloren haben, als er weggerannt ist."
+ },
+ {
+  "id": 67,
+  "rolle": "JUSTUS",
+  "text": "Oder als er am Schloss gearbeitet hat. Mit so einem dünnen Handschuh hinterlässt man keine Fingerabdrücke."
+ },
+ {
+  "id": 68,
+  "rolle": "PETER",
+  "text": "Na wunderbar. Ein Einbrecher mit Kellnerhandschuhen."
+ },
+ {
+  "id": 69,
+  "rolle": "TITUS",
+  "text": "So. Hier holt sie keiner mehr weg. Und jetzt alle ins Bett!"
+ },
+ {
+  "id": 70,
+  "rolle": "JUSTUS",
+  "text": "Fassen wir zusammen. Um zweiundzwanzig Uhr zwölf gibt jemand im verlassenen Leuchtturm an der Pelikanspitze Lichtzeichen. Kaum drei Stunden später versucht jemand, ausgerechnet die Kiste des verstorbenen Leuchtturmwärters zu stehlen. Kollegen, ich glaube nicht, dass das zwei verschiedene Geschichten sind."
+ },
+ {
+  "id": 71,
+  "rolle": "BOB",
+  "text": "Du meinst, das hängt zusammen?"
+ },
+ {
+  "id": 72,
+  "rolle": "JUSTUS",
+  "text": "Ich bin mir sogar ziemlich sicher."
+ },
+ {
+  "id": 73,
+  "rolle": "PETER",
+  "text": "Ich wusste es. Eine Woche Ferien ohne einen einzigen Fall. Das war einfach zu schön, um wahr zu sein."
+ },
+ {
+  "id": 74,
+  "rolle": "JUSTUS",
+  "text": "Freu dich, Peter. Die drei Detektive haben einen neuen Fall."
+ }
+]

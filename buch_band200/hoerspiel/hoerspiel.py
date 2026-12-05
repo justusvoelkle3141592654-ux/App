@@ -15,15 +15,18 @@ V = "/tmp/claude-0/voices/de_DE-"
 KLANG = os.path.join(HIER, "klang")
 OUT = os.path.join(HIER, "fertig")
 
-# Rolle: (Modell, Sprecher-ID, Tempo length_scale, Tonhöhe in Halbtönen, Lautstärke-Faktor)
-BESETZUNG = {
-    "ERZÄHLER": ("thorsten-high", None, 1.08, 0, 1.0),
-    "JUSTUS": ("pavoque-low", None, 1.0, 2, 1.0),
-    "PETER": ("karlsson-low", None, 0.97, 3, 1.0),
-    "BOB": ("thorsten_emotional-medium", 4, 0.98, 3, 1.0),
-    "TITUS": ("thorsten-medium", None, 1.05, -3, 1.0),
-    "MATHILDA": ("eva_k-x_low", None, 1.0, 0, 1.0),
+# Erzähler: Piper thorsten-high (wie im Hörbuch)
+ERZAEHLER = ("thorsten-high", None, 1.08)
+# Figuren: vorab erzeugte Speko-Aufnahmen in stimmen/NN/<zeile>.wav
+# Rolle: (Speko-Stimme, Tonhöhe in Halbtönen, Tempo-Faktor, Lautstärke-Faktor)
+FIGUREN = {
+    "JUSTUS": ("Inworld Reinhard", 0, 1.0, 1.0),
+    "PETER": ("Qwen Dylan", 0, 1.0, 1.0),
+    "BOB": ("Qwen Ethan", 0, 1.0, 1.0),
+    "TITUS": ("xAI Leo", -0.5, 1.0, 1.0),
+    "MATHILDA": ("Gradium Nele", -1.5, 0.95, 1.0),  # etwas tiefer und ernster
 }
+STIMMEN = os.path.join(HIER, "stimmen")
 
 # Ziel-Lautheit (RMS der aktiven Anteile); Sprache = 0.12
 PEGEL_ATMO = 0.014
@@ -61,20 +64,37 @@ def lade(pfad):
     return a
 
 
-def tonhoehe(a, halbtoene):
-    if halbtoene == 0:
+def tonhoehe(a, halbtoene, tempo=1.0, formant="shifted"):
+    if halbtoene == 0 and tempo == 1.0:
         return a
     with tempfile.TemporaryDirectory() as d:
         i, o = os.path.join(d, "i.wav"), os.path.join(d, "o.wav")
         wf.write(i, SR, a)
         r = 2 ** (halbtoene / 12)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", i, "-af",
-                        f"rubberband=pitch={r}:formant=shifted", o], check=True)
+                        f"rubberband=pitch={r}:tempo={tempo}:formant={formant}", o], check=True)
         return lade(o)
 
 
-def sprich(rolle, text):
-    modell, spk, ls, ht, vol = BESETZUNG[rolle]
+def pegel(a, vol=1.0):
+    rms = np.sqrt(np.mean(a[np.abs(a) > 0.01] ** 2)) if np.any(np.abs(a) > 0.01) else 1
+    return a / rms * 0.12 * vol
+
+
+def figur(rolle, n, zeile):
+    _, ht, tempo, vol = FIGUREN[rolle]
+    a = lade(os.path.join(STIMMEN, f"{n:02d}", f"{zeile:03d}.wav"))
+    # Stille am Anfang/Ende kürzen
+    idx = np.nonzero(np.abs(a) > 0.01)[0]
+    if len(idx):
+        a = a[max(0, idx[0] - int(0.03 * SR)): idx[-1] + int(0.08 * SR)]
+    a = tonhoehe(a, ht, tempo, "preserved")
+    return pegel(fade(a, 0.01, 0.03), vol)
+
+
+def sprich(text):
+    modell, spk, ls = ERZAEHLER
+    ht, vol = 0, 1.0
     v = stimme(modell)
     cfg = SynthesisConfig(speaker_id=spk, length_scale=ls, noise_scale=0.6, noise_w_scale=0.8)
     buf = io.BytesIO()
@@ -86,9 +106,7 @@ def sprich(rolle, text):
         a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
     g = np.gcd(sr, SR)
     a = resample_poly(a, SR // g, sr // g).astype(np.float32)
-    a = tonhoehe(a, ht)
-    rms = np.sqrt(np.mean(a[np.abs(a) > 0.01] ** 2)) if np.any(np.abs(a) > 0.01) else 1
-    return a / rms * 0.12 * vol
+    return pegel(a, vol)
 
 
 def fade(a, ein=0.05, aus=0.05):
@@ -139,6 +157,7 @@ def produziere(n):
     atmo_aktiv = None  # (key, start)
     atmo_liste = []
     letzte_rolle = None
+    nr = 0  # laufende Nummer der Figurenzeilen
     for z in zeilen:
         z = z.strip()
         if not z or z.startswith("#"):
@@ -170,8 +189,12 @@ def produziere(n):
             letzte_rolle = None
         elif kopf == "PAUSE":
             t += float(rest)
-        elif kopf in BESETZUNG:
-            a = sprich(kopf, rest)
+        elif kopf == "ERZÄHLER" or kopf in FIGUREN:
+            if kopf == "ERZÄHLER":
+                a = sprich(rest)
+            else:
+                nr += 1
+                a = figur(kopf, n, nr)
             if letzte_rolle is not None:
                 t += 0.3 if letzte_rolle != kopf else 0.15
             sprache.add(a, t)

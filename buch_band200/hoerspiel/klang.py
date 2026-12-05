@@ -36,6 +36,17 @@ SFX = {
     "zaun": ("someone climbing over a rattling chain link fence", 4, "sfx"),
     "auto_weg": ("a car engine starts and the car drives away", 7, "sfx"),
     "klopfen_holz": ("knocking with knuckles on a wooden chest", 2, "sfx"),
+    "moewen": ("seagulls calling over the ocean, waves in the distance", 8, "atmo"),
+    "kies_schritte": ("footsteps walking on gravel", 4, "sfx"),
+    "plane_flattert": ("tarpaulin flapping loudly in strong wind", 5, "sfx"),
+    "blech_klappert": ("loose sheet metal rattling in the wind", 4, "sfx"),
+    "ofen_auf": ("oven door opening, baking tray sliding out", 3, "sfx"),
+    "telefon_auflegen": ("old telephone receiver being put down on the hook", 2, "sfx"),
+    "schlafsack": ("rustling of a sleeping bag and blanket", 3, "sfx"),
+    "fenster_regen": ("rain hitting a window pane hard, close up", 6, "sfx"),
+    "schleichen": ("quiet creeping footsteps on a wooden floor at night", 4, "sfx"),
+    "hintertuer_regen": ("door opens and heavy rain becomes louder outside", 4, "sfx"),
+    "stolpern": ("someone stumbles over metal junk and keeps running", 3, "sfx"),
 }
 
 MUSIK = {
