@@ -14,27 +14,27 @@ SFX = {
     "hof_wind": ("warm wind rustling palm leaves, seagulls calling in the distance, outdoors", 10, "atmo"),
     "sturm_beginn": ("strong wind gusts and heavy rain beginning to fall, storm, outdoors", 10, "atmo"),
     "kueche_sturm": ("storm wind howling outside a house and rain drumming on a window, heard from indoors", 10, "atmo"),
-    "dachzimmer_sturm": ("heavy rain pattering on a roof and a window, thunderstorm, heard from inside a room", 10, "atmo"),
-    "nacht_regen": ("steady gentle rain at night, calm, heard from indoors", 10, "atmo"),
-    "hof_regen_nacht": ("steady rain falling outdoors at night, water dripping from a roof", 10, "atmo"),
+    "dachzimmer_sturm": ("heavy rain on a window and thunder, thunderstorm", 10, "atmo"),
+    "nacht_regen": ("gentle rain falling at night", 10, "atmo"),
+    "hof_regen_nacht": ("steady rain falling outdoors, water dripping", 10, "atmo"),
     "papier_blaettern": ("turning pages of a paper magazine", 3, "sfx"),
     "lkw_ankunft": ("old truck engine driving closer and stopping, engine turned off", 8, "sfx"),
     "autotuer": ("car door opening and slamming shut", 3, "sfx"),
-    "tuer_auf": ("wooden door opening with a creak", 3, "sfx"),
-    "abladen": ("unloading old wooden furniture from a truck, thumps and scraping", 6, "sfx"),
+    "tuer_auf": ("door creaking open", 3, "sfx"),
+    "abladen": ("moving heavy wooden furniture, thumps and scraping", 6, "sfx"),
     "kiste_absetzen": ("heavy wooden chest being set down on the ground, thud", 3, "sfx"),
-    "donner_fern": ("distant thunder rumbling", 6, "sfx"),
+    "donner_fern": ("thunder rumbling in the distance", 6, "sfx"),
     "donner_nah": ("loud thunder clap close by, rumbling", 6, "sfx"),
     "geschirr": ("plates and cutlery clinking on a dinner table", 4, "sfx"),
     "tonne_rollt": ("empty metal barrel falls over and rolls on concrete", 6, "sfx"),
-    "schreiben": ("pencil writing quickly on paper", 3, "sfx"),
-    "metall_klicken": ("metal tool scratching and clicking inside a padlock", 4, "sfx"),
+    "schreiben": ("writing with a pencil on paper, scribbling", 3, "sfx"),
+    "metall_klicken": ("lock picking, small metal clicking sounds", 4, "sfx"),
     "kopf_stoss": ("dull thud of a head bumping against a wooden beam", 2, "sfx"),
-    "schritte_treppe": ("quick footsteps running down wooden stairs", 4, "sfx"),
-    "lampe_klick": ("click of a flashlight switch", 2, "sfx"),
-    "rennen": ("people running fast through puddles in the rain", 5, "sfx"),
+    "schritte_treppe": ("footsteps running down wooden stairs", 4, "sfx"),
+    "lampe_klick": ("a single click of a plastic switch", 2, "sfx"),
+    "rennen": ("footsteps running fast on wet ground", 5, "sfx"),
     "zaun": ("someone climbing over a rattling chain link fence", 4, "sfx"),
-    "auto_weg": ("car door slams in the distance, engine starts and the car drives away", 7, "sfx"),
+    "auto_weg": ("a car engine starts and the car drives away", 7, "sfx"),
     "klopfen_holz": ("knocking with knuckles on a wooden chest", 2, "sfx"),
 }
 
@@ -87,7 +87,35 @@ def musik():
         print("musik", k, round(time.time() - t), flush=True)
 
 
+def best(keys, n=3):
+    """Mehrere Kandidaten erzeugen und den mit der besten CLAP-Übereinstimmung behalten."""
+    from diffusers import AudioLDMPipeline
+    from transformers import ClapModel, ClapProcessor
+    import librosa
+    pipe = AudioLDMPipeline.from_pretrained("cvssp/audioldm-m-full", torch_dtype=torch.float32)
+    pipe.set_progress_bar_config(disable=True)
+    cm = ClapModel.from_pretrained("laion/clap-htsat-unfused"); cp = ClapProcessor.from_pretrained("laion/clap-htsat-unfused")
+    for k in keys:
+        p, d, typ = SFX[k]
+        cands = []
+        for seed in range(n):
+            a = pipe(p, num_inference_steps=100, audio_length_in_s=float(max(d, 4)), guidance_scale=3.0,
+                     negative_prompt="low quality, music, speech, talking, noise",
+                     generator=torch.Generator().manual_seed(100 + seed)).audios[0][: int(16000 * d)]
+            cands.append(a)
+        with torch.no_grad():
+            te = cm.get_text_features(**cp(text=[p], return_tensors="pt", padding=True))
+            ae = cm.get_audio_features(**cp(audios=[librosa.resample(c, orig_sr=16000, target_sr=48000) for c in cands],
+                                            sampling_rate=48000, return_tensors="pt"))
+        sim = (torch.nn.functional.normalize(ae, dim=-1) @ torch.nn.functional.normalize(te, dim=-1).T)[:, 0]
+        i = int(sim.argmax())
+        wf.write(os.path.join(OUT, f"{k}.wav"), 16000, norm(cands[i]))
+        print("best", k, [round(float(x), 2) for x in sim], flush=True)
+
+
 if __name__ == "__main__":
+    if len(sys.argv) > 2 and sys.argv[1] == "best":
+        best(sys.argv[2:]); sys.exit()
     os.makedirs(OUT, exist_ok=True)
     was = sys.argv[1] if len(sys.argv) > 1 else "alle"
     if was in ("sfx", "alle"):

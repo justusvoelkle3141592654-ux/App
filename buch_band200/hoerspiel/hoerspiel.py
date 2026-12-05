@@ -25,11 +25,19 @@ BESETZUNG = {
     "MATHILDA": ("eva_k-x_low", None, 1.0, 0, 1.0),
 }
 
-# Pegel (linear) relativ zur Sprache
-PEGEL_ATMO = 0.16
-PEGEL_SFX = 0.55
-PEGEL_MUSIK_SOLO = 0.55
-PEGEL_MUSIK_BETT = 0.13
+# Ziel-Lautheit (RMS der aktiven Anteile); Sprache = 0.12
+PEGEL_ATMO = 0.014
+PEGEL_SFX = 0.05
+PEGEL_MUSIK_SOLO = 0.07
+PEGEL_MUSIK_BETT = 0.018
+
+
+def rmsnorm(a, ziel):
+    aktiv = np.abs(a) > (np.max(np.abs(a)) * 0.05 + 1e-9)
+    r = np.sqrt(np.mean(a[aktiv] ** 2)) if np.any(aktiv) else 1.0
+    a = a / r * ziel
+    spitze = np.max(np.abs(a))
+    return a / spitze * 0.7 if spitze > 0.7 else a
 
 _stimmen = {}
 
@@ -141,12 +149,12 @@ def produziere(n):
             m = lade(os.path.join(KLANG, f"musik_{rest}.wav"))
             if rest in ("titel", "ende", "uebergang"):
                 m = fade(m, 0.02, 1.5 if rest != "uebergang" else 0.8)
-                musik.add(m * PEGEL_MUSIK_SOLO, t)
+                musik.add(rmsnorm(m, PEGEL_MUSIK_SOLO), t)
                 # Sprache setzt kurz vor Ende ein
                 t += len(m) / SR - (2.0 if rest == "titel" else 0.6)
             else:
                 m = fade(m, 1.0, 3.0)
-                musik.add(m * PEGEL_MUSIK_BETT, t)
+                musik.add(rmsnorm(m, PEGEL_MUSIK_BETT), t)
                 t += 0.8
             letzte_rolle = None
         elif kopf == "ATMO":
@@ -156,7 +164,7 @@ def produziere(n):
         elif kopf == "SFX":
             s = lade(os.path.join(KLANG, f"{rest}.wav"))
             s = fade(s, 0.01, 0.3)
-            effekte.add(s * PEGEL_SFX, t)
+            effekte.add(rmsnorm(s, PEGEL_SFX), t)
             d = len(s) / SR
             t += min(d * 0.7, 3.0) if d > 2.5 else d * 0.8
             letzte_rolle = None
@@ -176,8 +184,8 @@ def produziere(n):
     for key, s, e in atmo_liste:
         a = lade(os.path.join(KLANG, f"{key}.wav"))
         lang = int((e - s + 1.5) * SR)
-        a = fade(loop(a, lang), 1.5, 2.0)
-        atmo.add(a * PEGEL_ATMO, s)
+        a = fade(loop(rmsnorm(a, PEGEL_ATMO), lang), 1.5, 2.0)
+        atmo.add(a, s)
     ende = int((t + 1.0) * SR)
     L = max(len(x.a) for x in (sprache, effekte, musik, atmo))
     for x in (sprache, effekte, musik, atmo):
