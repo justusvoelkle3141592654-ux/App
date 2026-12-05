@@ -1,0 +1,141 @@
+# Der Mann mit dem Hotelplan
+MUSIK: uebergang
+ERZÄHLER: Kapitel zehn. Der Mann mit dem Hotelplan.
+PAUSE: 0.6
+ATMO: innen
+ERZÄHLER: Tante Mathilda rief sofort die Polizei. Diesmal kam nicht Kommissar Reynolds selbst, sondern ein junger Beamter namens Officer Brenner, der sich die aufgebrochene Zentrale ansah, den Stiefelabdruck fotografierte und alles in ein kleines Notizbuch schrieb. Als Justus ihm erklären wollte, dass der Einbruch mit dem Licht im Leuchtturm, dem Taucher Rick Sandoval und dem Schatz der Esperanza zusammenhing, hörte der Beamte höflich zu und nickte. Aber Justus sah an seinem Gesicht, dass er die Geschichte für die blühende Fantasie dreier Jungen in den Sommerferien hielt.
+SFX: telefon
+BRENNER: Ich gebe das an Kommissar Reynolds weiter. Der Kommissar ist heute leider den ganzen Tag bei einer Besprechung in Los Angeles. Morgen ist er wieder im Büro.
+ERZÄHLER: Er klappte sein Notizbuch zu.
+BRENNER: Und ihr schließt euren Wohnwagen in Zukunft besser ab. Mit einem Riegel am Fenster.
+ERZÄHLER: Als der Streifenwagen abgefahren war, ließ sich Peter auf einen alten Gartenstuhl fallen.
+PETER: Morgen. Morgen ist Samstag. Morgen Abend ist die Ebbe.
+ERZÄHLER: Bevor sie irgendetwas anderes taten, räumten sie die Zentrale auf. Es dauerte fast eine Stunde. Bob sortierte die Bücher zurück ins Regal, eines nach dem anderen, und strich bei jedem die geknickten Seiten glatt. Peter flickte die aufgeschlitzten Kissen mit Klebeband, weil Tante Mathilda gerade keine Zeit zum Nähen hatte. Justus sammelte die Zettel auf, die überall auf dem Boden verstreut lagen, und heftete sie wieder an die Pinnwand.
+ERZÄHLER: Ganz zuletzt fand er unter der Sitzbank das Blatt mit dem Satz, den er am Dienstag mit dickem Filzstift geschrieben hatte. Es war zerknittert, und an einer Ecke war ein schlammiger Abdruck. Aber man konnte die Worte noch gut lesen: WO DAS WASSER STEIGT, FÜHRT DER WEG NACH OBEN.
+ERZÄHLER: Justus strich das Blatt glatt und heftete es wieder an seinen alten Platz, genau in die Mitte der Pinnwand.
+JUSTUS: Sie haben uns das Buch weggenommen. Aber nicht das, was wir im Kopf haben.
+ATMO: hof_wind
+ERZÄHLER: Onkel Titus brachte noch am Vormittag einen kleinen eisernen Riegel aus der Werkstatt und schraubte ihn innen an das Fenster des Wohnwagens.
+TITUS: So. Den hätte ich schon vor Jahren anbringen sollen. Wer jetzt noch hier einsteigen will, braucht eine Brechstange.
+JUSTUS: Dann haben wir heute einen Tag, um Beweise zu finden.
+ERZÄHLER: Justus hatte sich wieder gefasst, aber seine Stimme klang härter als sonst.
+JUSTUS: Lasst uns systematisch vorgehen. Wer kommt als Mann im grünen Kombi infrage? Wer hat ein Motiv, wer hatte die Gelegenheit?
+ERZÄHLER: Bob schlug sein Notizbuch auf.
+SFX: papier_blaettern
+BOB: Hank Dorsey hat kein grünes Auto. Er hat nur sein Boot und einen alten Pick-up, der in der Bucht oben am Weg steht. Ein weißer, das habe ich gestern gesehen. Und die Gestalt im Leuchtturm war schlank. Dorsey ist breit wie ein Schrank.
+PETER: Gloria Hollister fährt ein kleines rotes Auto. Und sie ist eine Frau. Die Gestalt war ein Mann. Oder?
+JUSTUS: Ziemlich sicher. Die Größe, die Bewegungen. Aber mit Hut und langem Mantel kann man sich täuschen.
+BOB: Bleibt Victor Malone. Er fährt einen silbernen Geländewagen. Aber er ist reich. Er könnte noch ein zweites Auto haben. Er hat glänzende Lederschuhe, wie die zweite Spur im Turm. Und er hat ein Motiv. Er will das Gelände. Vielleicht will er auch den Schatz.
+JUSTUS: Malone. Wir wissen zu wenig über ihn. Bob, wo hat er sein Büro?
+ATMO: innen
+ERZÄHLER: Bob hatte es schon am Mittwoch herausgefunden. Die Malone Development Group hatte für die Dauer des Hotelprojekts ein kleines Büro in Rocky Beach angemietet, in einem neuen, gläsernen Geschäftshaus an der Strandpromenade, über einem Laden für Surfbretter.
+JUSTUS: Dann statten wir Mr. Malone einen Besuch ab.
+PETER: Einfach so? Der hat gesagt, er ruft die Polizei, wenn er uns noch einmal sieht.
+JUSTUS: Am Leuchtturm. Von seinem Büro hat er nichts gesagt.
+ERZÄHLER: Das Geschäftshaus an der Strandpromenade hatte eine große Glastür und einen klimatisierten Eingangsbereich mit einer Topfpalme. Auf einem Schild neben dem Aufzug stand: 2. Stock – Malone Development Group – Pelican Point Resort. Die drei Jungen nahmen die Treppe.
+ERZÄHLER: Oben gab es einen kleinen Empfangsraum mit weißen Sesseln. An der Wand hing ein großes, gerahmtes Bild, das dasselbe gläserne Hotel zeigte wie das Bauschild an der Küstenstraße, nur noch größer und noch glänzender. Auf einem Tisch in der Mitte stand ein Modell des Hotels aus Kunststoff und Holz, mit winzigen Palmen, einem blauen Swimmingpool und kleinen Figuren, die auf Liegestühlen lagen. Der Leuchtturm war nicht zu sehen. An seiner Stelle stand ein runder Glaspavillon mit der Aufschrift Sky-Bar.
+BOB: Sie wollen ihn wirklich abreißen.
+ATMO: meer
+ERZÄHLER: Peter beugte sich über das Modell. Neben dem Swimmingpool stand eine winzige Figur mit einer Sonnenbrille und hielt einen noch winzigeren Cocktail in der Hand. Am Strand unter den Klippen lagen weitere Figuren auf bunten Handtüchern.
+PETER: Schaut mal. Die haben sogar die Bucht eingebaut. Aber da, wo Dorseys Steg ist, liegt jetzt ein Bootshafen mit weißen Jachten.
+BOB: Für Dorsey ist in diesem Modell kein Platz. Und für Ezra auch nicht.
+JUSTUS: Und für den Pelikan auch nicht.
+ERZÄHLER: Justus zeigte auf die Nordseite der Landzunge. Dort, wo laut Hank Dorsey das Pelikanmaul liegen musste, hatten die Architekten eine breite Treppe aus Beton bis hinunter ans Wasser gezeichnet. Von einer Höhle war nichts zu sehen.
+SFX: schritte_treppe
+ERZÄHLER: Hinter dem Empfangstisch saß die junge Frau mit dem Klemmbrett, die sie am Dienstag am Leuchtturm gesehen hatten. Sie erkannte die Jungen sofort, und ihre Augen wurden groß.
+SEKRETAERIN: Ihr seid doch ... Mr. Malone ist sehr beschäftigt.
+JUSTUS: Es dauert nur fünf Minuten. Es geht um den Leuchtturm. Und um einen Einbruch.
+ERZÄHLER: Bevor die junge Frau antworten konnte, öffnete sich hinter ihr eine Tür. Victor Malone stand im Türrahmen, das Telefon noch am Ohr. Als er die drei Jungen sah, verfinsterte sich sein Gesicht.
+MALONE: Ich rufe zurück. Was wollt ihr denn hier?
+JUSTUS: Mit Ihnen sprechen, Mr. Malone. Es wird nicht lange dauern.
+ERZÄHLER: Malone sah aus, als wolle er sie sofort hinauswerfen. Dann schien er es sich anders zu überlegen. Vielleicht, weil die junge Frau neben ihm stand. Vielleicht auch nur aus Neugier.
+MALONE: Fünf Minuten.
+ERZÄHLER: Malone trat zur Seite.
+ATMO: innen
+ERZÄHLER: Sein Büro war groß und hell, mit einem breiten Fenster aufs Meer. Auf dem Schreibtisch lagen Baupläne, Verträge und eine Tasse kalter Kaffee. An der Wand hingen gerahmte Fotos von anderen Hotels, die Malone gebaut hatte, und ein Zeitungsausschnitt aus der Rocky Beach Gazette. Malone setzte sich hinter den Schreibtisch und ließ die Jungen stehen.
+MALONE: Also?
+ERZÄHLER: Justus kam ohne Umschweife zur Sache.
+JUSTUS: Mr. Malone, am Montagabend hat jemand versucht, auf dem Schrottplatz meines Onkels eine Kiste aus Ezra Hollisters Nachlass zu stehlen. Am Dienstag hat uns jemand im Leuchtturm eingeschlossen. Am Mittwoch wurde im Strandhaus von Miss Hollister eingebrochen. Und heute Nacht hat jemand das Logbuch des Leuchtturms aus unserem Wohnwagen gestohlen.
+ERZÄHLER: Malone lehnte sich zurück.
+MALONE: Und was habe ich damit zu tun?
+JUSTUS: Das möchten wir herausfinden. Wo waren Sie am Montagabend? Zwischen zweiundzwanzig Uhr und ein Uhr nachts?
+ERZÄHLER: Für einen Moment sah es aus, als würde Malone explodieren. Seine Ohren wurden rot. Dann tat er etwas Unerwartetes. Er lachte. Es war kein freundliches Lachen, aber es war echt.
+MALONE: Ihr verdächtigt mich? Mich? Victor Malone? Ihr habt Nerven, das muss man euch lassen.
+ERZÄHLER: Er stand auf, ging zur Wand und tippte auf den gerahmten Zeitungsausschnitt.
+MALONE: Lest das.
+ERZÄHLER: Bob trat näher. Es war ein Artikel vom Dienstag. Die Überschrift lautete: STÜRMISCHE STADTRATSSITZUNG ZUM HOTELPROJEKT. Darunter war ein Foto, auf dem Victor Malone an einem Rednerpult stand, umringt von Leuten mit Protestschildern. Bob las den ersten Absatz vor.
+BOB: Bis kurz nach ein Uhr nachts dauerte am Montag die Sitzung des Stadtrats, in der Bauunternehmer Victor Malone seine Pläne für das umstrittene Pelican Point Resort vorstellte. Wegen des Sturms fiel zweimal der Strom aus. Zahlreiche Bürger protestierten gegen den geplanten Abriss des historischen Leuchtturms.
+MALONE: Ich stand von acht Uhr abends bis nach eins im Rathaus. Vor sechzig Zeugen, einem Reporter und dem Bürgermeister. Bei Kerzenlicht, zum Teil. Ich hatte wahrhaftig keine Zeit, nebenbei auf Schrottplätzen herumzuklettern.
+ERZÄHLER: Justus sah sich das Foto lange an. Dann nickte er langsam.
+JUSTUS: Das ist ein ausgezeichnetes Alibi, Mr. Malone.
+MALONE: Das will ich meinen.
+PETER: Fahren Sie noch ein anderes Auto außer dem silbernen Geländewagen? Einen grünen Kombi vielleicht?
+ERZÄHLER: Malone sah ihn an, als hätte er ihn gefragt, ob er in einem Ruderboot zur Arbeit fahre.
+MALONE: Einen Kombi? Ich? Nein. Ich fahre einen Geländewagen. Nur den.
+JUSTUS: Darf ich noch etwas fragen? Am Dienstagnachmittag waren Sie am Leuchtturm. Wir hatten den Eindruck, dass Sie sich dort gut auskennen. Waren Sie oft dort?
+MALONE: Natürlich war ich oft dort. Es ist mein zukünftiges Baugelände. Ich habe Vermesser hingeschickt, Gutachter, Architekten.
+ERZÄHLER: Malone setzte sich wieder.
+MALONE: Und jedes Mal habe ich den alten Hollister angetroffen, der mich mit einem Besen vom Grundstück gejagt hat. Wörtlich, mit einem Besen.
+ERZÄHLER: Er schnaubte.
+MALONE: Ich habe ihm ein Vermögen geboten, damit er auszieht. Ein schönes Apartment in der Stadt, mit Meerblick und allem. Er hat abgelehnt. Jedes Mal.
+BOB: Und jetzt ist er tot.
+ERZÄHLER: Malone sah ihn scharf an.
+MALONE: Ich weiß, was ihr denkt. Aber der alte Mann ist mit vierundachtzig Jahren friedlich in seinem Bett eingeschlafen. Das steht im Totenschein. Ich habe vieles getan, um an dieses Grundstück zu kommen, und nicht alles davon war nett. Aber ich bin ein Geschäftsmann, kein Verbrecher.
+ERZÄHLER: Er verschränkte die Arme.
+MALONE: Und um ehrlich zu sein: Ich habe von dieser ganzen Gegend langsam genug. Da oben an der Pelikanspitze geht es zu wie auf einem Jahrmarkt. Jedes Mal, wenn meine Leute hinfahren, schleicht da jemand herum. Mal der Fischer mit seinem Hund. Mal die Nichte, die heulend vor dem Haus sitzt. Mal irgendwelche Spaziergänger. Und sogar dieser Museumsmensch mit seinem Fotoapparat, der jeden Stein dreimal fotografiert. Die ganze Stadt scheint sich auf einmal für einen alten Leuchtturm zu interessieren, für den sich zwanzig Jahre lang kein Mensch interessiert hat.
+ERZÄHLER: Justus horchte auf.
+JUSTUS: Der Museumsmensch? Mr. Price?
+MALONE: Keine Ahnung, wie der heißt. Ein Kerl mit Fliege und Bart. War in den letzten Monaten mindestens fünfmal da oben, wenn ich dort war. Hat mir einmal einen Vortrag gehalten, dass der Turm unter Denkmalschutz gestellt werden müsste.
+ERZÄHLER: Malone winkte ab.
+MALONE: Ein Spinner. Harmlos.
+JUSTUS: Wann genau war das? Das letzte Mal, dass Sie ihn gesehen haben?
+ERZÄHLER: Malone zuckte mit den Schultern.
+MALONE: Weiß ich nicht mehr. Vor ein paar Wochen vielleicht. Er war mit dem alten Hollister zusammen, die beiden standen bei dieser schwarzen Glocke und haben sich unterhalten. Oder besser gesagt, der Museumsmensch hat geredet, und der Alte hat geschwiegen.
+ERZÄHLER: Er sah auf seine teure Armbanduhr.
+MALONE: Eure fünf Minuten sind um. Sogar sieben. Raus jetzt. Und wenn ihr den Kerl findet, der in eurem Wohnwagen eingebrochen ist, dann sagt ihm von mir, dass er auf meinem Grundstück nichts verloren hat.
+ATMO: meer
+ERZÄHLER: Draußen auf der Strandpromenade setzten sich die drei Jungen auf eine Bank und starrten aufs Meer. Möwen kreisten über dem Strand. Ein Mann mit einem Metalldetektor suchte im Sand nach verlorenen Münzen.
+SFX: moewen_sfx
+PETER: Malone war es also nicht. Er war die ganze Nacht im Rathaus. Vor sechzig Zeugen.
+JUSTUS: Zumindest war er nicht der Einbrecher auf dem Schrottplatz. Und er fährt keinen grünen Kombi. Ich glaube ihm.
+BOB: Und Dorsey ist es nicht. Und Gloria auch nicht. Dann bleibt ja keiner mehr übrig!
+ERZÄHLER: Peter kramte in seiner Hosentasche und fand drei zerknitterte Dollarscheine.
+PETER: Ich hole uns ein Eis. Wenn ich schon nicht weiß, wer der Täter ist, dann will ich wenigstens nicht auch noch verhungern.
+ERZÄHLER: Er kam mit drei Waffeln zurück: Erdbeere für Bob, Schokolade für sich selbst und Vanille für Justus, weil Justus behauptete, Vanille sei die einzige Sorte, bei der man beim Nachdenken nicht abgelenkt werde. Justus nahm seine Waffel, bedankte sich und hielt sie dann einfach in der Hand, ohne davon zu essen. Das Eis begann zu schmelzen und tropfte ihm auf die Finger. Er merkte es nicht.
+ERZÄHLER: Justus antwortete nicht. Er saß da und starrte auf den Mann mit dem Metalldetektor, aber Peter und Bob sahen, dass er ihn gar nicht wahrnahm. Seine Augen waren halb geschlossen. Mit Daumen und Zeigefinger knetete er seine Unterlippe. Er dachte nach. Angestrengt. Sehr angestrengt.
+JUSTUS: Doch. Es bleibt noch jemand übrig.
+PETER: Wer denn?
+ERZÄHLER: Justus antwortete nicht direkt. Stattdessen fragte er.
+JUSTUS: Bob, als wir am Mittwoch im Museum waren. Was hat Mr. Price gesagt, als er die Münze betrachtet hat? Erinnerst du dich an seine genauen Worte? Als er über Ezras Nachlass sprach?
+ERZÄHLER: Bob runzelte die Stirn und blätterte in seinem Notizbuch zurück.
+SFX: papier_blaettern
+BOB: Ich habe nicht alles mitgeschrieben. Er hat gesagt, er hätte Ezra gekannt. Er habe ihn ein paarmal besucht. Und dann hat er gefragt, was Ezra noch hinterlassen hat. So eine alte Seemannskiste sei oft voller Schätze. Seekarten, Logbücher ... und dann ist unten das Tablett runtergefallen.
+JUSTUS: Und davor? Unmittelbar davor? Was hat er aufgezählt?
+ERZÄHLER: Bob dachte nach.
+BOB: Seekarten, Logbücher ...
+ERZÄHLER: Er schloss die Augen.
+BOB: Briefe. Und einen ... einen alten Messingschlüssel.
+ERZÄHLER: Er riss die Augen wieder auf.
+ERZÄHLER: Peter sah von einem zum anderen.
+PETER: Ja und? Was ist daran so besonders?
+JUSTUS: Peter. Wer wusste am Mittwoch, dass in Ezras Kiste ein Messingschlüssel lag?
+ERZÄHLER: Peter öffnete den Mund. Dann schloss er ihn wieder. Dann sagte er.
+PETER: Wir. Onkel Titus. Tante Mathilda. Und ... später Gloria, aber der haben wir es erst am Nachmittag erzählt.
+JUSTUS: Genau. Mr. Price haben wir die Münze gezeigt. Nur die Münze. Den Schlüssel nicht. Wir haben ihm gegenüber nie einen Schlüssel erwähnt. Und trotzdem hat er ihn in seine Aufzählung eingereiht, ganz beiläufig, zwischen Logbüchern und Briefen. Nicht irgendeinen Schlüssel. Einen alten Messingschlüssel.
+BOB: Vielleicht war das ein Zufall. Vielleicht hat er einfach irgendwas aufgezählt, was in alten Kisten so rumliegt.
+JUSTUS: Vielleicht. Vielleicht hat er aber auch vom Schlüssel gewusst, weil Ezra ihn ihm einmal gezeigt hat, oder weil er ihn bei seinen Besuchen gesehen hat. Und wenn er wusste, dass Ezra einen besonderen Schlüssel hatte, dann wusste er vielleicht auch, wozu er gehört.
+ERZÄHLER: Er stand auf.
+JUSTUS: Kollegen, wir haben einen Fehler gemacht. Wir haben nach dem Unfreundlichen gesucht. Nach dem, der uns wegjagt und anschreit. Dorsey. Malone. Aber Ezra hat in seinem Brief geschrieben: Traue keinem, der zu freundlich fragt.
+BOB: Mr. Price.
+JUSTUS: Mr. Price. Der freundlichste Mensch, den wir in diesem ganzen Fall getroffen haben. Der uns Hilfe angeboten hat. Der das Logbuch fotografiert hat. Der weiße Baumwollhandschuhe in der Tasche trägt. Der uns ausdrücklich vor Hank Dorsey gewarnt hat. Und der nach Malones Worten in den letzten Monaten ständig an der Pelikanspitze war und mit Ezra bei der Glocke stand.
+ERZÄHLER: Peter schüttelte langsam den Kopf.
+PETER: Aber Just, das ist doch alles ... ich meine, das beweist doch nichts. Handschuhe hat jeder Museumsmensch. Fotografieren ist sein Job. Und dass er sich für den Leuchtturm interessiert, ist doch normal.
+JUSTUS: Du hast vollkommen recht. Jeder einzelne dieser Punkte lässt sich harmlos erklären. Aber zusammen ...
+ERZÄHLER: Er ballte die Faust.
+JUSTUS: Zusammen ergeben sie ein Bild. Und es gibt noch etwas, das wir prüfen können. Etwas, das man nicht so leicht wegerklären kann.
+BOB: Was denn?
+JUSTUS: Mr. Price hat gestern gesagt, sein Auto sei in der Werkstatt. Und der Mann, der uns im Turm eingeschlossen hat, fährt einen dunkelgrünen Kombi mit kaputtem rechtem Rücklicht und einem Kennzeichen, das mit Vier R beginnt.
+ERZÄHLER: Justus schwang sich auf sein Fahrrad.
+JUSTUS: Lasst uns herausfinden, was für ein Auto Mr. Price fährt.
+ATMO: aus
+MUSIK: uebergang

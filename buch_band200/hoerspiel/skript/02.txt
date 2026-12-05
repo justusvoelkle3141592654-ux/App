@@ -1,0 +1,136 @@
+# Die Seemannskiste
+MUSIK: uebergang
+ERZÄHLER: Kapitel zwei. Die Seemannskiste.
+PAUSE: 0.6
+ATMO: nacht_grillen
+ERZÄHLER: Am nächsten Morgen war der Sturm vorbei, als hätte es ihn nie gegeben. Die Sonne schien von einem blank geputzten Himmel, die Luft roch frisch und salzig, und nur die abgerissenen Palmwedel auf den Straßen und die großen Pfützen auf dem Hof des Schrottplatzes erinnerten an die vergangene Nacht.
+ERZÄHLER: Kommissar Reynolds kam kurz nach acht Uhr. Er war ein großer, ruhiger Mann mit grauen Schläfen, der die drei Detektive schon von einigen früheren Fällen kannte. Er hörte sich die Geschichte von Onkel Titus an, sah sich das zerkratzte Vorhängeschloss an und betrachtete die Stelle am Zaun, über die der Einbrecher geflohen war. Die Spuren im Gras des Nachbargrundstücks hatte der Regen fast völlig verwischt.
+ERZÄHLER: Dann zeigte ihm Justus den weißen Handschuh.
+ERZÄHLER: Kommissar Reynolds drehte ihn kurz in der Hand und seufzte.
+REYNOLDS: Ein Baumwollhandschuh. So etwas bekommt man in jedem Baumarkt, in jedem Fotogeschäft und in jeder Apotheke. Maler benutzen sie, Juweliere, Fotografen, Leute, die Silber putzen. Ich fürchte, damit kommen wir nicht weit.
+JUSTUS: Aber er beweist, dass der Einbrecher vorsichtig war. Er wollte keine Fingerabdrücke hinterlassen. Das war kein Gelegenheitsdieb, Herr Kommissar. Der Mann wusste genau, was er wollte. Er ist an allen anderen Dingen vorbeigegangen und direkt zur Seemannskiste.
+ERZÄHLER: Der Kommissar lächelte.
+REYNOLDS: Du hast wie immer gut aufgepasst, Justus. Ich lasse heute Nacht ab und zu einen Streifenwagen vorbeifahren. Aber ich bitte euch: Spielt nicht wieder Detektiv auf eigene Faust. Wer nachts mit dem Auto vorfährt und über Zäune klettert, der ist kein harmloser Spaßvogel.
+ERZÄHLER: Er gab Justus den Handschuh zurück.
+REYNOLDS: Behalte ihn. Und wenn euch noch etwas auffällt, ruft ihr mich an.
+ATMO: hof_wind
+ERZÄHLER: Kaum war der Streifenwagen vom Hof gefahren, holte Onkel Titus einen riesigen Bolzenschneider aus der Werkstatt.
+TITUS: So. Ich habe für diese Kiste bezahlt. Und wenn sich schon wildfremde Leute mitten in der Nacht dafür interessieren, dann will ich jetzt auch wissen, was drin ist.
+ERZÄHLER: Tante Mathilda stand mit verschränkten Armen daneben und tat so, als interessiere sie das alles überhaupt nicht. Aber sie ging auch nicht weg.
+ERZÄHLER: Peter und Bob knieten schon neben der Kiste, bevor Onkel Titus überhaupt die Griffe des Bolzenschneiders richtig gepackt hatte. Justus stand etwas dahinter. Er wirkte ruhig, aber Bob bemerkte, dass er an seiner Unterlippe zupfte. Das tat Justus immer, wenn er besonders angestrengt nachdachte oder besonders aufgeregt war. Meistens war es beides.
+ERZÄHLER: Onkel Titus setzte den Bolzenschneider an, drückte die langen Griffe zusammen, und mit einem lauten Knacken sprang der Bügel des Vorhängeschlosses auf. Peter und Justus hoben den schweren Deckel an. Er knarrte in den Scharnieren.
+ERZÄHLER: Ein Geruch nach altem Papier, nach Teer und nach Meer stieg aus der Kiste auf. Ganz oben lag eine zusammengefaltete Öljacke, gelb und brüchig vom Alter. Darunter eine Kapitänsmütze mit einem angelaufenen Anker auf dem Schirm. Ein Fernglas in einem Lederetui. Ein zusammengerolltes Seil. Ein Taschenmesser mit Griffen aus Horn.
+ERZÄHLER: Peter nahm die Kapitänsmütze heraus, klopfte den Staub ab und setzte sie auf. Sie war ihm viel zu groß und rutschte ihm sofort bis auf die Augenbrauen.
+SFX: klopfen_holz
+PETER: Kapitän Shaw meldet sich zum Dienst.
+ERZÄHLER: Peter salutierte.
+BOB: Kapitän Shaw sieht aus wie ein Pilz.
+MATHILDA: Setz die Mütze wieder ab, Peter. Die hat einem Toten gehört. Das gehört sich nicht.
+ERZÄHLER: Peter nahm sie hastig ab und legte sie zurück in die Kiste, sehr vorsichtig, als könnte sie zerbrechen. Onkel Titus nahm das Fernglas aus dem Etui und hielt es prüfend gegen das Licht. Die Linsen waren klar und ohne Kratzer.
+TITUS: Gute Arbeit. Das hat er gepflegt. Das hat er oft benutzt.
+PETER: Nicht gerade der Schatz der Karibik.
+BOB: Warte ab.
+ERZÄHLER: Bob beugte sich tiefer in die Kiste.
+ERZÄHLER: Unter dem Seil lag ein großes, dickes Buch, eingebunden in dunkelbraunes, abgegriffenes Leder. Bob hob es heraus. Auf dem Deckel stand, mit goldenen Buchstaben eingeprägt, die schon fast abgerieben waren: WACHBUCH – LEUCHTFEUER PELIKANSPITZE.
+JUSTUS: Das Logbuch des Leuchtturms.
+ERZÄHLER: Justus nahm es vorsichtig entgegen.
+JUSTUS: Jeder Leuchtturmwärter musste so ein Buch führen. Darin wurde alles eingetragen: das Wetter, die Windstärke, wann das Licht eingeschaltet wurde, welche Schiffe vorbeigefahren sind, besondere Vorkommnisse.
+ERZÄHLER: Neben dem Logbuch lag ein kleines Holzkästchen, nicht größer als eine Streichholzschachtel. Und darunter, ganz unten auf dem Boden der Kiste, ein Briefumschlag. Er war mit rotem Siegellack verschlossen. Auf der Vorderseite stand in großer, etwas zittriger Schrift: Für meine Nichte Gloria. Persönlich.
+ERZÄHLER: Tante Mathilda nahm den Brief sofort an sich.
+MATHILDA: Der gehört nicht uns. Den bringen wir der jungen Frau zurück. Titus, wo wohnt sie?
+TITUS: Sie hat bis Sonntag ein Strandhaus gemietet. Im Möwenweg, ganz am Ende. Danach fährt sie zurück nach San Francisco.
+JUSTUS: Wir bringen ihr den Brief. Heute noch.
+ERZÄHLER: Tante Mathilda sah ihn misstrauisch an, dann gab sie ihm den Umschlag.
+MATHILDA: Aber ihr macht ihn nicht auf. Verstanden?
+JUSTUS: Selbstverständlich nicht, Tante Mathilda.
+ERZÄHLER: Justus öffnete das kleine Holzkästchen. Auf einem Bett aus verblichenem rotem Samt lagen zwei Dinge. Das eine war ein Schlüssel. Er war aus Messing, schwer und ungefähr so lang wie ein Finger. Sein Griff war wie ein kleiner Anker geformt, und auf dem Schaft war eine Zahl eingraviert: eine 7. Das andere war eine Münze. Sie war dunkel angelaufen, aber dort, wo Justus mit dem Daumen darüberrieb, schimmerte sie silbern. Auf der einen Seite war ein Kreuz zu erkennen, auf der anderen ein Wappen und eine Jahreszahl: 1866.
+BOB: Wow. Eine echte alte Silbermünze!
+JUSTUS: Spanische Prägung, würde ich sagen.
+ERZÄHLER: Justus hielt die Münze ins Licht.
+JUSTUS: Oder mexikanisch. In dieser Zeit war vieles, was an der Küste Kaliforniens im Umlauf war, aus Mexiko.
+PETER: Und der Schlüssel? Wozu gehört der? Zu der Kiste jedenfalls nicht. Das Schloss hier war ein ganz anderes.
+ERZÄHLER: Justus drehte den Schlüssel nachdenklich in den Fingern.
+JUSTUS: Das wissen wir noch nicht. Aber Ezra Hollister hat ihn sorgfältig aufbewahrt. In einem Kästchen mit Samt. Zusammen mit einer Münze, die über hundertfünfzig Jahre alt ist. So etwas tut man nicht mit einem gewöhnlichen Kellerschlüssel.
+ERZÄHLER: Onkel Titus war ein wenig enttäuscht. Er hatte wohl auf Goldbarren oder wenigstens auf einen wertvollen alten Sextanten gehofft. Aber er erlaubte den Jungen, das Logbuch, den Schlüssel und die Münze für ein paar Tage auszuleihen.
+TITUS: Aber ihr passt gut darauf auf! Wer weiß, vielleicht ist das Buch für einen Sammler etwas wert.
+ATMO: innen
+ERZÄHLER: Die drei Detektive zogen sich in ihre Zentrale zurück. Die Zentrale war ein ausrangierter Campingwagen, der ganz hinten auf dem Schrottplatz stand, so gut versteckt hinter Bergen aus alten Möbeln, Brettern und Blechteilen, dass man ihn vom Hof aus überhaupt nicht sehen konnte. Man erreichte ihn nur über einen schmalen Gang zwischen zwei Stapeln aus Fensterrahmen, und auch nur, wenn man wusste, wo man abbiegen musste. Onkel Titus hatte den Wagen vor langer Zeit für die Jungen dort abgestellt. Drinnen gab es einen kleinen Tisch, eine Sitzbank, ein Regal voller Bücher, ein altes Telefon und eine Pinnwand, an der die Notizen zu ihren Fällen hingen.
+ERZÄHLER: Sie legten das Logbuch auf den Tisch und schlugen es auf.
+ERZÄHLER: Vorher aber holte Bob die große Lupe aus der Schublade und legte den Messingschlüssel darunter. Aus der Nähe sah man, dass der kleine Anker am Griff von Hand gefeilt war, nicht gegossen. Die Kanten waren an manchen Stellen ein wenig ungleichmäßig. Der Bart des Schlüssels war lang und hatte tiefe Einkerbungen.
+JUSTUS: Für eine gewöhnliche Haustür ist der zu lang. Und für einen Schrank oder eine Schublade erst recht. So einen Schlüssel braucht man für ein Schloss, das in sehr dickem Holz oder in Metall sitzt.
+PETER: Und die Sieben? Vielleicht gibt es noch sechs andere Schlüssel. Nummer eins bis sechs.
+JUSTUS: Möglich. Oder die Sieben bedeutet etwas ganz anderes. Eine Hausnummer. Ein Fach. Eine Tür.
+ERZÄHLER: Er legte den Schlüssel zurück in das Kästchen.
+JUSTUS: Wir werden es herausfinden. Aber zuerst das Buch.
+ERZÄHLER: Die ersten Seiten stammten aus dem Jahr 1962. Die Schrift war klein, ordentlich und gleichmäßig. Jede Zeile begann mit einem Datum und einer Uhrzeit. Dann folgten Angaben zum Wetter, zur Sicht und zum Wind.
+BOB: 14. März 1962, 18:40 Uhr. Feuer gezündet. Wind Nordwest, Stärke 4. Sicht gut. Frachter ‚Columbia Star‘ auf Südkurs passiert. 15. März, 6:20 Uhr. Feuer gelöscht. Nebel über der Bucht.
+ATMO: nebel
+ERZÄHLER: Sie blätterten weiter. Seite um Seite, Jahr um Jahr. Es war, als würde man durch die Zeit reisen. Stürme, Nebel, vorbeifahrende Schiffe. Einmal ein Fischerboot in Seenot, dessen Mannschaft Ezra mit einem Signal gerettet hatte. Einmal ein Wal in der Bucht. Einmal ein Blitzeinschlag in den Turm.
+SFX: papier_blaettern
+PETER: Das ist ja spannend. Aber ein Geheimnis sehe ich hier nirgends.
+JUSTUS: Weiter hinten. Seht mal hier.
+ERZÄHLER: Ab dem Jahr 1998 veränderten sich die Einträge. Das Leuchtfeuer war abgeschaltet worden, und es gab nichts mehr, was ein Wärter offiziell hätte eintragen müssen. Aber Ezra Hollister hatte weitergeschrieben. Nicht mehr jeden Tag, sondern nur noch ab und zu. Und seine Einträge waren seltsam geworden.
+BOB: Neumond. Der Pelikan schläft. Springebbe, null Komma drei Fuß. Der Weg ist offen. Sieben Schritte nach Norden, dann das Herz.
+ERZÄHLER: Er sah auf.
+BOB: Was soll das denn heißen?
+PETER: Hier ist noch einer.
+ERZÄHLER: Peter zeigte auf eine Seite weiter hinten.
+PETER: Sie haben wieder gefragt. Ich habe nichts gesagt. Das Licht weiß es. Das Licht schweigt.
+JUSTUS: Und hier. Ein Eintrag vom vergangenen Herbst, nur ein paar Monate vor seinem Tod. Er kommt jetzt jede Woche. Er ist freundlich. Zu freundlich. Ich traue ihm nicht.
+ATMO: innen
+ERZÄHLER: Für einen Moment war es ganz still in der Zentrale. Draußen kreischte eine Möwe.
+SFX: moewen_sfx
+BOB: Wer kam jede Woche?
+JUSTUS: Das schreibt er nicht. Er nennt keinen einzigen Namen. Nur ‚sie‘ und ‚er‘. Als hätte er Angst gehabt, dass jemand anderes das Buch liest.
+PETER: Also gut.
+ERZÄHLER: Peter lehnte sich zurück.
+PETER: Der alte Ezra hatte ein Geheimnis. Irgendjemand wollte es aus ihm herausbekommen. Ezra hat geschwiegen. Jetzt ist Ezra tot, und dieser Jemand will das Logbuch. Und vielleicht auch den Schlüssel und die Münze.
+JUSTUS: Eine ausgezeichnete Zusammenfassung, Zweiter.
+ERZÄHLER: Bob holte sein Notizbuch hervor.
+BOB: Ich schreibe alle seltsamen Einträge ab. Mit Datum. Falls dem Buch etwas passiert, haben wir wenigstens eine Kopie.
+JUSTUS: Gute Idee. Und danach fahren wir zur Pelikanspitze.
+ERZÄHLER: Peter verschluckte sich beinahe an seinem Apfel.
+PETER: Zum Leuchtturm? Jetzt? Nachdem da letzte Nacht irgendein Verrückter mit einer Lampe herumgeklettert ist?
+JUSTUS: Gerade deshalb. Bei Tageslicht ist es ungefährlich. Und wir müssen herausfinden, ob dort jemand gewesen ist und was er gesucht hat. Spuren verschwinden schnell, besonders nach einem Regen.
+ERZÄHLER: Bob brauchte fast eine Stunde, um alle seltsamen Einträge in sein Notizbuch zu übertragen. Es waren mehr, als sie gedacht hatten. Viele hatten mit Mondphasen und Gezeiten zu tun. Manche enthielten Zahlen, die sie nicht verstanden. Und einer, ganz am Ende des Buches, war in Großbuchstaben geschrieben und zweimal unterstrichen: WO DAS WASSER STEIGT, FÜHRT DER WEG NACH OBEN.
+PETER: Wo das Wasser steigt, führt der Weg nach oben. Das ist doch Unsinn. Wenn das Wasser steigt, dann will man doch nach oben. Das weiß jedes Kind.
+BOB: Vielleicht ist es genau so gemeint. Ein Hinweis darauf, was man tun soll, wenn die Flut kommt.
+JUSTUS: Oder es ist ein Rätsel. Der alte Ezra hat seine Einträge absichtlich unverständlich geschrieben. Wer das Buch zufällig in die Hand bekommt, soll nichts damit anfangen können. Nur jemand, der weiß, worum es geht, versteht die Sätze.
+PETER: Und wir wissen nicht, worum es geht.
+JUSTUS: Noch nicht.
+ERZÄHLER: Justus schrieb den Satz mit dickem Filzstift auf ein Blatt Papier und heftete es an die Pinnwand. Dort hing er nun, mitten zwischen den Notizen zu ihren alten Fällen, und schien sie herauszufordern.
+SFX: schreiben
+ERZÄHLER: Gegen Mittag rief Tante Mathilda zum Essen. Es gab Eintopf mit dicken Bohnen, und Onkel Titus erzählte, er habe am Vormittag schon zwei Anrufe bekommen. Ein Sammler aus Santa Monica habe gefragt, ob er Gegenstände aus dem Nachlass Hollister verkaufe, besonders alte Bücher und Seekarten. Und ein Mann, der seinen Namen nicht nennen wollte, habe gefragt, ob die Seemannskiste noch zu haben sei.
+TITUS: Ich habe beiden gesagt, dass ich noch nicht weiß, was ich verkaufe. Komisch, was? Jahrelang interessiert sich kein Mensch für den alten Ezra, und auf einmal will jeder seinen Krempel haben.
+ERZÄHLER: Justus warf Peter und Bob einen bedeutungsvollen Blick zu.
+MUSIK: spannung
+ERZÄHLER: Nach dem Essen gingen die drei zurück zur Zentrale, um ihre Fahrräder zu holen, die Taschenlampen und die beiden Funkgeräte, die Bob zu seinem Geburtstag bekommen hatte. Bob ging voraus, durch den schmalen Gang zwischen den Fensterrahmen. Plötzlich blieb er so abrupt stehen, dass Peter gegen ihn prallte.
+PETER: Was ist?
+ERZÄHLER: Bob antwortete nicht. Er zeigte nur stumm auf die Tür der Zentrale.
+ERZÄHLER: Dort hing ein Zettel. Jemand hatte ihn mit einer Reißzwecke an das Holz gepinnt. Es war ein Blatt aus gutem, dickem, cremefarbenem Papier. Darauf stand in einer schönen, gleichmäßigen, beinahe altmodischen Handschrift, geschrieben mit brauner Tinte:
+ERZÄHLER: LASST DIE FINGER VOM LEUCHTTURM. DAS IST KEIN SPIEL FÜR KINDER.
+ERZÄHLER: Peter wurde blass.
+PETER: Jemand war hier. Hier, direkt an unserer Zentrale. Am helllichten Tag. Während wir beim Essen saßen.
+ERZÄHLER: Justus nahm den Zettel vorsichtig ab und hielt ihn ins Licht.
+JUSTUS: Braune Tinte. Ein Füllfederhalter, kein Kugelschreiber. Seht ihr, wie die Linien an manchen Stellen dicker werden? Die Feder hat sich beim Schreiben gespreizt. Und das Papier ist teuer. Das hat kein Jugendlicher geschrieben, der uns einen Streich spielen will. Das hat ein erwachsener Mensch geschrieben, der Wert auf schöne Dinge legt.
+BOB: Und der weiß, wo unsere Zentrale ist. Das wissen nicht viele Leute.
+ERZÄHLER: Bob schlug das Logbuch noch einmal auf, legte den Zettel daneben und verglich die beiden Handschriften.
+SFX: papier_blaettern
+BOB: Ezra war es jedenfalls nicht. Selbst wenn er noch leben würde. Seine Schrift ist klein und eckig, und in den letzten Jahren hat sie gezittert. Die hier ist groß und rund und ganz gleichmäßig. Wie aus einem Schönschreibheft.
+JUSTUS: Und Ezra hat mit Bleistift oder mit schwarzer Tinte geschrieben. Nicht ein einziges Mal mit brauner. Ich habe darauf geachtet.
+PETER: Du hast beim Durchblättern auf die Farbe der Tinte geachtet?
+JUSTUS: Ein Detektiv achtet auf alles, Peter.
+ERZÄHLER: Sie suchten den Boden rund um die Zentrale nach Fußspuren ab, fanden aber nichts. Der schmale Gang war mit Kies und alten Dachziegeln ausgelegt, und auf Kies hinterlässt niemand Abdrücke. Auch am Zaun hinter dem Campingwagen war nichts zu sehen. Wer immer den Zettel gebracht hatte, war gekommen und gegangen, ohne die geringste Spur zu hinterlassen.
+JUSTUS: Er muss uns beobachtet haben. Vielleicht schon heute Morgen, als wir mit dem Logbuch hierhergegangen sind.
+ERZÄHLER: Peter sah sich nervös um, als könnte hinter jedem Stapel alter Möbel jemand lauern.
+PETER: Leute, das wird mir langsam unheimlich. Vielleicht sollten wir auf diese Warnung hören. Vielleicht sollten wir das alles Kommissar Reynolds geben und uns aus der Sache raushalten.
+ERZÄHLER: Justus faltete den Zettel sorgfältig zusammen und steckte ihn in die Tasche, zu dem weißen Handschuh.
+JUSTUS: Peter. Denk mal nach. Wer schickt eine Warnung?
+ERZÄHLER: Peter zögerte.
+PETER: Jemand, der nicht will, dass wir etwas herausfinden?
+JUSTUS: Genau. Jemand, der Angst hat, dass wir etwas herausfinden. Diese Warnung beweist, dass es am Leuchtturm wirklich etwas zu entdecken gibt. Etwas Wichtiges. Wir fahren hin. Jetzt erst recht.
+ATMO: hof_wind
+ERZÄHLER: Peter stöhnte. Bob grinste. Und zehn Minuten später radelten die drei Detektive die Küstenstraße entlang nach Norden, der Pelikanspitze entgegen.
+SFX: fahrrad
+ATMO: aus
+MUSIK: uebergang

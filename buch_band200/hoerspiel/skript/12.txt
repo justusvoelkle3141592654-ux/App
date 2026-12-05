@@ -1,0 +1,163 @@
+# Wettlauf gegen die Gezeiten
+MUSIK: uebergang
+ERZÄHLER: Kapitel zwölf. Wettlauf gegen die Gezeiten.
+PAUSE: 0.6
+ERZÄHLER: Am Samstagmorgen um Viertel nach acht standen die drei Detektive vor dem Polizeirevier von Rocky Beach. Sie hatten kaum geschlafen. Bob hatte die Fotos aus seinem Handy am Abend noch auf dem Computer seines Vaters vergrößert und ausgedruckt. Justus hatte alles aufgeschrieben, was sie wussten, in der richtigen Reihenfolge, auf vier eng beschriebenen Seiten. Peter hatte nichts aufgeschrieben, aber er hatte drei Tassen Kakao getrunken und war so zappelig, dass er nicht stillstehen konnte.
+ATMO: innen
+ERZÄHLER: Kommissar Reynolds saß in seinem Büro hinter einem Berg von Akten. Er sah müde aus. Als die drei Jungen hereinkamen, seufzte er, aber er bat sie, sich zu setzen.
+REYNOLDS: Officer Brenner hat mir von dem Einbruch in eurem Wohnwagen erzählt. Und von euren Theorien. Also. Ich höre.
+ERZÄHLER: Justus erzählte. Er erzählte alles, von Anfang an, ruhig und genau, und er ließ nichts aus. Nicht die verriegelte Turmtür und auch nicht Peters Sturz an der Abbruchkante, obwohl Peter ihn dabei unter dem Tisch gegen das Schienbein trat. Bob legte die Fotos auf den Schreibtisch, eines nach dem anderen. Den Warnzettel neben dem Briefpapier aus Mr. Price' Büro. Das Tintenfass mit der braunen Tinte. Den grünen Kombi mit dem überklebten Rücklicht und dem Kennzeichen 4RK. Die Karte mit dem markierten Pelikanmaul. Die Gezeitentabelle. Die Kisten mit den Originalen und den Versandetiketten nach Los Angeles. Und zuletzt erzählte Justus von dem Telefongespräch, das sie durch den Zaun belauscht hatten.
+ERZÄHLER: Kommissar Reynolds sagte lange nichts. Er nahm die Fotos in die Hand, eines nach dem anderen, und betrachtete sie genau. Dann legte er sie zurück und rieb sich die Augen.
+REYNOLDS: Leonard Price. Ich kenne ihn seit fünfzehn Jahren. Er hat meiner Tochter bei einem Schulprojekt geholfen. Er sitzt im Kulturausschuss der Stadt.
+ERZÄHLER: Er schüttelte den Kopf.
+REYNOLDS: Wenn das stimmt, was ihr sagt ...
+JUSTUS: Es stimmt, Herr Kommissar.
+REYNOLDS: Ich weiß. Das ist ja das Schlimme.
+MUSIK: spannung
+ERZÄHLER: Kommissar Reynolds richtete sich auf, und plötzlich wirkte er gar nicht mehr müde.
+REYNOLDS: Gut. Hört mir genau zu. Ihr hattet kein Recht, in Mr. Price' Büro herumzuschnüffeln, und darüber reden wir noch. Aber was ihr da gefunden habt, ist ernst. Sehr ernst. Ich werde beim Richter einen Durchsuchungsbeschluss für das Museum beantragen. Wegen der vertauschten Ausstellungsstücke. Am Wochenende ist das schwierig, aber ich versuche es. Und ich lasse am Flughafen nachfragen, ob für Sonntagmorgen ein Flug auf den Namen Price gebucht ist.
+BOB: Und heute Nacht? An der Pelikanspitze?
+ERZÄHLER: Der Kommissar seufzte.
+REYNOLDS: Heute Abend ist das Sommerfest auf dem Rathausplatz. Feuerwerk, Musik, dreitausend Menschen. Jeder Beamte, den ich habe, ist dort eingeteilt, ich selbst auch. Das Feuerwerk ist um elf vorbei. Danach fahre ich mit zwei Kollegen sofort zur Pelikanspitze. Gegen Viertel vor zwölf können wir dort sein. Dann erwischen wir die beiden, wenn sie aus der Höhle kommen.
+PETER: Aber was ist, wenn sie früher fertig sind? Wenn sie mit dem Boot verschwinden, bevor Sie da sind?
+REYNOLDS: Mr. Price' Auto steht dann noch dort. Und ich weiß, wo er wohnt.
+ERZÄHLER: Kommissar Reynolds beugte sich über den Schreibtisch und sah jedem der drei Jungen nacheinander in die Augen.
+REYNOLDS: Und jetzt kommt der wichtigste Teil. Ihr drei bleibt heute Abend zu Hause. Ihr geht nicht zum Leuchtturm. Ihr geht nicht auf euren Hügel. Ihr geht nirgendwohin. Die beiden Männer sind gefährlich. Und das Pelikanmaul ist noch gefährlicher. Habt ihr mich verstanden?
+PETER: Ja, Herr Kommissar.
+ERZÄHLER: Das sagten Peter und Bob gleichzeitig.
+ERZÄHLER: Justus sagte nichts. Er nickte nur.
+ERZÄHLER: Draußen schien die Sonne, aber im Radio, das in der Eingangshalle des Reviers lief, sagte der Wetterbericht.
+RADIO: ... und gegen Abend zieht vom Meer her dichter Nebel auf, der sich in der Nacht über die gesamte Küste legen wird. Autofahrer werden gebeten, vorsichtig zu fahren ...
+JUSTUS: Nebel.
+BOB: Was ist mit Nebel?
+ERZÄHLER: Bob sprach, als sie wieder draußen auf der Treppe des Reviers standen.
+JUSTUS: Nichts. Mir ist nur gerade der Brief eingefallen. Wenn Nebel kommt, ruft sie.
+ERZÄHLER: Er schüttelte den Kopf, als wolle er einen lästigen Gedanken vertreiben.
+JUSTUS: Wahrscheinlich bedeutet es gar nichts.
+ERZÄHLER: Der Tag schien kein Ende zu nehmen. Die drei halfen Onkel Titus beim Sortieren von Schrauben, nur um irgendetwas zu tun zu haben. Sie putzten die Zentrale, bis auch die letzten Spuren des Einbruchs verschwunden waren. Sie riefen bei Gloria Hollister an, wie sie es versprochen hatten, und erzählten ihr, was sie herausgefunden hatten. Gloria war entsetzt.
+GLORIA: Mr. Price? Der Mann vom Museum? Der war doch so nett bei der Beerdigung!
+ERZÄHLER: Dann versprach sie, die Tür abzuschließen und auf Nachricht von ihnen zu warten.
+ERZÄHLER: Zum Mittagessen gab es Pfannkuchen, und Onkel Titus war bester Laune. Er hatte am Vormittag den ausgestopften Pelikan an ein Restaurant am Pier verkauft, das ihn über die Bar hängen wollte.
+TITUS: Ohne das fehlende Auge. Ich habe ihm ein neues eingesetzt. Einen Knopf von Mathildas altem Wintermantel.
+MATHILDA: Von meinem was?
+MUSIK: spannung
+ERZÄHLER: Onkel Titus wurde plötzlich sehr still und sehr mit seinem Pfannkuchen beschäftigt.
+MATHILDA: Kommt ihr heute Abend mit zum Sommerfest? Es gibt eine Kapelle und ein Feuerwerk. Und Mrs. Henderson verkauft wieder ihre Zitronentörtchen.
+JUSTUS: Wir sind ziemlich müde. Die letzten Nächte waren kurz. Ich glaube, wir bleiben lieber hier.
+ERZÄHLER: Tante Mathilda sah ihn prüfend an. Justus hielt dem Blick stand. Peter starrte auf seinen Teller. Bob putzte seine Brille, obwohl sie schon sauber war.
+MATHILDA: Na gut. Ihr seht wirklich aus wie drei ausgewrungene Waschlappen. Aber wehe, ihr stellt irgendeinen Unsinn an.
+JUSTUS: Bestimmt nicht, Tante Mathilda.
+ERZÄHLER: Und es war das erste Mal in diesem Fall, dass er sich dabei richtig schlecht fühlte.
+ATMO: nebel
+ERZÄHLER: Am Nachmittag wurde Justus immer stiller. Er saß auf dem Dach der Zentrale, die Arme um die Knie geschlungen, und starrte nach Westen. Über dem Meer hatte sich ein grauweißer Streifen gebildet, der langsam breiter wurde und auf die Küste zukroch. Nebel.
+ERZÄHLER: Peter kletterte zu ihm hinauf.
+PETER: Du überlegst, ob wir doch hinfahren.
+ERZÄHLER: Es war keine Frage.
+ERZÄHLER: Justus antwortete nicht sofort.
+JUSTUS: Denk mal nach, Peter. Mr. Price hat am Telefon gesagt, dass er mit dem ersten Flug am Sonntagmorgen verschwindet. Sandoval hat ein Boot. Was werden sie mit dem Schatz machen, wenn sie ihn aus der Höhle geholt haben?
+ERZÄHLER: Peter überlegte.
+PETER: Ins Boot laden?
+JUSTUS: Genau. Sie bringen ihn mit dem Schlauchboot von der Höhle zur Black Marlin, die draußen ankert. Und dann ist er weg. Sandoval fährt mit dem Schatz die Küste hinunter, Price fährt mit seinem Auto nach Hause, als wäre nichts gewesen, und fliegt morgen früh ab. Selbst wenn Kommissar Reynolds um Viertel vor zwölf an der Pelikanspitze ist, findet er nur einen grünen Kombi. Und Price wird behaupten, er habe einen nächtlichen Spaziergang gemacht. Bei Nebel. Und was ist dann bewiesen?
+PETER: Dass er komisch ist.
+JUSTUS: Genau. Mehr nicht. Und der Schatz der Esperanza, den Ezra Hollister sein ganzes Leben lang beschützt hat, ist für immer verloren.
+ERZÄHLER: Bob war unbemerkt hinter ihnen auf das Dach geklettert.
+BOB: Kommissar Reynolds hat gesagt, wir sollen zu Hause bleiben.
+JUSTUS: Ich weiß. Und er hat recht. Wir gehen nicht in die Nähe der Höhle.
+ERZÄHLER: Er drehte sich zu ihnen um.
+JUSTUS: Aber wir können beobachten. Vom Hügel aus. Wie am Mittwoch. Wir sehen nach, in welche Richtung die Black Marlin fährt, wenn sie abfährt. Und wenn Kommissar Reynolds kommt, können wir es ihm sofort sagen. Damit er die Küstenwache alarmieren kann. Das ist alles.
+ERZÄHLER: Peter und Bob sahen sich an.
+PETER: Nur beobachten.
+JUSTUS: Nur beobachten.
+PETER: Ehrenwort?
+JUSTUS: Ehrenwort.
+ATMO: hof_wind
+MUSIK: verfolgung
+ERZÄHLER: Sie bereiteten alles vor. Bob packte seine beiden Funkgeräte ein, frisch aufgeladen, das Morseheft und seine Taschenlampe mit dem roten Bonbonpapier. Justus steckte Ezras Fernglas ein, seine eigene Taschenlampe und, wie immer seit Dienstag, den Messingschlüssel und die Kopie von Ezras Skizze. Peter holte aus der Werkstatt von Onkel Titus eine Rolle festes Seil, ungefähr fünfzehn Meter lang, und hängte sie sich quer über die Schulter.
+SFX: lampe_klick
+BOB: Wozu das denn?
+PETER: Nur für den Fall. Am Mittwoch hätte ich mir ein Seil gewünscht.
+ERZÄHLER: Und dann schrieb Justus einen Zettel. Er schrieb ihn sorgfältig und legte ihn auf sein Kopfkissen, unter die Bettdecke, sodass nur eine Ecke hervorschaute.
+SFX: schreiben
+ERZÄHLER: Liebe Tante Mathilda, lieber Onkel Titus, wir sind an der Pelikanspitze, auf dem Hügel gegenüber vom Leuchtturm. Wir beobachten nur. Kommissar Reynolds weiß Bescheid, worum es geht. Falls wir um Mitternacht nicht zurück sind, ruft ihn bitte sofort an. Es tut mir leid. Justus.
+PETER: Glaubst du, sie finden ihn?
+JUSTUS: Tante Mathilda sieht jeden Abend nach mir. Auch wenn sie glaubt, dass ich das nicht merke.
+ATMO: nebel
+ERZÄHLER: Um halb zehn brachen sie auf. Der Nebel hatte die Küste inzwischen erreicht. Er lag wie dicke, feuchte Watte über den Straßen von Rocky Beach. Die Straßenlaternen waren nur noch verschwommene gelbe Kugeln. Vom Rathausplatz drang gedämpft Musik herüber, und ab und zu sah man ein Feuerwerk den Nebel von innen rot und grün aufleuchten, wie ein Gewitter in einer Wolke.
+ERZÄHLER: Draußen auf der Küstenstraße war es noch schlimmer. Der Nebel war so dicht, dass sie kaum fünf Meter weit sehen konnten. Sie fuhren hintereinander, ganz langsam, die Fahrradlampen eingeschaltet, und hielten sich immer am rechten Straßenrand. Das Rauschen der Brandung klang gedämpft und gleichzeitig unheimlich nah.
+ERZÄHLER: Einmal tauchte direkt vor Peter ein Briefkasten aus dem Grau auf, so plötzlich, dass er im letzten Moment ausweichen musste und beinahe in den Straßengraben fuhr. Danach fuhr er langsamer. Ein anderes Mal kam ihnen ein Auto entgegen, nur als zwei verschwommene Lichter, die aus dem Nichts erschienen, vorbeirauschten und wieder verschwanden. Die drei hielten an und warteten mit klopfendem Herzen, bis das Motorengeräusch verklungen war. Aber es war nur ein Lieferwagen auf dem Weg in die Stadt.
+SFX: auto_weg
+BOB: Wenn wir uns hier verlieren, finden wir uns nie wieder.
+JUSTUS: Dann bleiben wir zusammen. Immer in Rufweite. Und wer etwas sieht oder hört, sagt sofort Bescheid.
+ERZÄHLER: Als sie den Hügel erreichten, war es zehn nach zehn. Sie versteckten die Räder und kletterten in die Mulde zwischen den Felsbrocken. Von hier aus sahen sie: nichts. Nur Grau. Der Leuchtturm, der am Mittwoch so deutlich im Mondlicht gestanden hatte, war verschwunden.
+SFX: leiter
+PETER: Na toll. Beobachten. Super Plan.
+JUSTUS: Warte.
+ATMO: meer
+ERZÄHLER: Und tatsächlich. Ab und zu riss der Nebel auf, wenn ein Windstoß vom Meer kam. Dann sah man für ein paar Sekunden den Turm, das Wärterhaus, ein Stück der Landzunge, und über allem einen blassen, verschwommenen Vollmond. Dann schlossen sich die Schwaden wieder.
+MUSIK: spannung
+ERZÄHLER: Um zweiundzwanzig Uhr einunddreißig hörten sie ein Auto. Kein Licht, aber das Brummen eines Motors und das Knirschen von Reifen auf Schotter. Als der Nebel kurz aufriss, sahen sie den grünen Kombi am Ende des Weges, nahe beim Turm. Eine Gestalt stieg aus. Sie trug keinen Hut diesmal, sondern eine Wollmütze und eine dunkle Jacke, und auf dem Rücken einen Rucksack. Die Gestalt ging nicht zum Turm. Sie ging zum Rand der Landzunge, auf die Nordseite, wo ein schmaler, steiler Pfad zwischen den Felsen zum Meer hinunterführte. Dann war sie im Nebel verschwunden.
+BOB: Price.
+ERZÄHLER: Ein paar Minuten später hörten sie ein anderes Geräusch. Draußen auf dem Wasser, gedämpft vom Nebel. Das Brummen eines Außenbordmotors. Es kam näher, umrundete die Pelikanspitze und verstummte auf der Nordseite.
+SFX: boot_motor
+JUSTUS: Das Schlauchboot von der Black Marlin. Sandoval.
+ERZÄHLER: Dann geschah lange nichts. Die Zeit kroch dahin. Elf Uhr. Vom Rathausplatz drang das letzte, große Feuerwerk herüber, ein dumpfes Grollen im Nebel. Jetzt musste Kommissar Reynolds aufbrechen. Viertel nach elf.
+ERZÄHLER: Justus war unruhig geworden. Er hatte mehrmals das Fernglas gehoben, aber im Nebel war es nutzlos.
+JUSTUS: Ich sehe die Nordseite nicht. Von hier aus sehen wir nicht, wann sie aus der Höhle kommen. Und nicht, wohin sie fahren.
+PETER: Dann sehen wir es eben nicht. Reynolds kommt gleich.
+JUSTUS: In einer halben Stunde. Und um halb zwölf sind sie vielleicht schon weg.
+ERZÄHLER: Er biss sich auf die Lippe.
+JUSTUS: Peter. Das Schlauchboot. Kennst du dich mit Außenbordmotoren aus?
+ERZÄHLER: Peter sah ihn misstrauisch an.
+PETER: Ein bisschen. Mein Vater hat einen. Warum?
+JUSTUS: Wie startet man so einen Motor?
+PETER: Man zieht an einer Schnur. Und man braucht den Notausschalter. Das ist so ein kleiner Plastikclip an einer Leine. Den steckt man in den Motor, und die Leine macht man am Handgelenk fest. Wenn man über Bord fällt, reißt der Clip raus, und der Motor geht aus.
+ERZÄHLER: Peter verstummte. Dann sagte er langsam.
+PETER: Und ohne den Clip springt der Motor gar nicht erst an.
+JUSTUS: Und ohne Motor, kommen sie mit dem Schatz nicht zur Black Marlin. Sie müssten rudern, im Nebel, mit schwerer Ladung. Oder sie müssten hierbleiben, bis Kommissar Reynolds kommt.
+BOB: Justus. Du hast ein Ehrenwort gegeben. Wir gehen nicht in die Nähe der Höhle.
+JUSTUS: Nicht in die Höhle. Nur bis zum Boot. Das Boot liegt draußen auf den Felsen. Die beiden sind in der Höhle drin und haben zu tun. Sie haben nur eine Stunde Zeit, bis das Wasser zurückkommt. Sie werden nicht vorher herauskommen. Wir nehmen den Clip, und wir sind in zwei Minuten wieder oben.
+ERZÄHLER: Peter und Bob sahen sich an. Es war Peter, der schließlich nickte.
+PETER: Okay. Aber nur ich gehe an das Boot. Ich weiß, wie der Clip aussieht. Ihr wartet oben am Pfad.
+JUSTUS: Wir gehen zusammen. Bis zum Ende des Pfades. Dann gehst du allein zum Boot, und wir passen auf.
+ATMO: nebel
+ERZÄHLER: Sie ließen die Fahrräder und die Decken zurück, schlichen den Hügel hinunter, über die Straße und auf die Landzunge hinaus. Im Nebel tauchte der grüne Kombi auf, dunkel und verlassen. Dahinter der Turm, eine bleiche, riesige Säule, deren Spitze sich im Grau verlor. Und daneben, im Glockenstuhl, die schwarze Nebelglocke, still und reglos.
+SFX: schleichen
+ERZÄHLER: Im Vorbeigehen streifte Justus' Taschenlampe die Glocke. Für einen Augenblick glänzte am unteren Rand die Stelle auf, an der Peter am Dienstag die Farbe abgekratzt hatte. Justus blieb stehen. Irgendetwas regte sich in seinem Kopf, ein Gedanke, der schon seit Tagen dort herumschwirrte, ohne dass er ihn zu fassen bekam.
+SFX: lampe_klick
+PETER: Just! Komm schon!
+ERZÄHLER: Justus riss sich los. Der Gedanke war verschwunden, so schnell, wie er gekommen war.
+ERZÄHLER: Der Pfad an der Nordseite war schmal und steil. Er führte in engen Kehren über Felsstufen hinunter, und die Steine waren feucht und glitschig vom Nebel. Justus ging voraus, die Taschenlampe mit der Hand abgeschirmt, sodass nur ein dünner Lichtstreifen auf den Boden fiel. Peter folgte, dann Bob. Das Rauschen des Meeres wurde lauter.
+SFX: lampe_klick
+ERZÄHLER: Unten öffnete sich eine kleine, felsige Bucht. Das Wasser war weit, unglaublich weit zurückgewichen. Wo sonst die Wellen gegen die Klippen schlugen, lagen jetzt glitschige, mit Tang bedeckte Felsen und kleine Tümpel, in denen der Mond sich verschwommen spiegelte. Es roch nach Salz, nach Fisch und nach nassem Stein.
+ERZÄHLER: In den Tümpeln zwischen den Felsen bewegte sich etwas. Kleine Krebse huschten seitwärts in die Spalten, als der Lichtstreifen der Taschenlampe sie streifte. An den Steinen klebten Seesterne in Rot und Violett, und Seeanemonen, die sich bei Ebbe zu glänzenden, grünen Klumpen zusammengezogen hatten. Bob hätte unter anderen Umständen stundenlang hier hocken und alles betrachten können. Heute sah er nur auf seine Füße und auf die dunkle Felswand vor ihnen.
+SFX: schleichen
+ATMO: meer
+ERZÄHLER: Peter blickte über die Schulter zurück, hinaus aufs Meer. Irgendwo dort draußen, hinter der grauen Wand aus Nebel, lag das Wasser. Es war jetzt weit weg. Aber es würde wiederkommen. Das tat es immer.
+ERZÄHLER: Und am Fuß der Klippe, direkt unter dem Leuchtturm, war ein Loch im Felsen. Ein dunkler, gezackter Spalt, ungefähr doppelt so hoch wie ein Mensch, oben spitz zulaufend, unten breiter, mit zwei vorspringenden Felsnasen links und rechts. Er sah tatsächlich aus wie der offene Schnabel eines riesigen Vogels. Das Pelikanmaul. Aus seinem Inneren drang ein schwacher Lichtschein. Und davor, halb auf die Felsen gezogen, lag ein graues Schlauchboot mit einem Außenbordmotor.
+SFX: boot_motor
+PETER: Da.
+JUSTUS: Geh. Schnell. Wir passen auf.
+ERZÄHLER: Peter huschte über die Felsen. Er rutschte einmal aus, fing sich, und erreichte das Schlauchboot. Er beugte sich über den Motor. Da war er. Der kleine rote Plastikclip an seiner gelben, gewundenen Leine, eingesteckt in den Motor. Peter zog ihn heraus. Es machte leise klick. Er steckte den Clip in die Hosentasche und drehte sich um, um zurückzulaufen.
+SFX: boot_motor
+ERZÄHLER: In diesem Moment flammte am Eingang des Pelikanmauls ein grelles Licht auf.
+MUSIK: spannung
+ERZÄHLER: Eine Stirnlampe. Und darunter ein großer, bärtiger Mann in einem schwarzen Neoprenanzug und hohen Gummistiefeln, der ein Brecheisen in der Hand hielt. Er war gerade aus der Höhle gekommen, vielleicht um etwas aus dem Boot zu holen. Und er sah Peter direkt an.
+SANDOVAL: He! Was machst du da?
+ERZÄHLER: Peter rannte los. Aber die Felsen waren glitschig, und die Gummistiefel des Mannes hatten das bessere Profil. Nach drei Schritten hatte der Mann ihn eingeholt und packte ihn am Kragen. Peter strampelte und schlug um sich, aber der Mann hielt ihn mühelos fest, mit einer Hand, als wäre er eine Katze.
+SFX: rennen
+BOB: Lass ihn los!
+ERZÄHLER: Bob rannte über die Felsen.
+SFX: rennen
+JUSTUS: Bob, nicht!
+ERZÄHLER: Aber es war zu spät. Der Mann streckte den anderen Arm aus und bekam auch Bob zu fassen.
+ATMO: nebel
+ERZÄHLER: Justus stand allein auf dem Pfad. Er hätte weglaufen können. Den Pfad hinauf, zur Straße, im Nebel verschwinden. Hilfe holen. Aber er sah Peter, der sich im Griff des großen Mannes wand, und Bob, dessen Brille schief auf der Nase hing, und er wusste, dass er das nicht konnte.
+ERZÄHLER: Er ging langsam die letzten Stufen hinunter, über die Felsen, auf den Mann mit der Stirnlampe zu.
+JUSTUS: Lassen Sie meine Freunde los, Mr. Sandoval.
+ERZÄHLER: Der Mann lachte. Dann rief er über die Schulter in die Höhle hinein.
+SANDOVAL: Leonard! Komm mal raus! Wir haben Besuch!
+ERZÄHLER: Aus dem Pelikanmaul trat eine schlanke Gestalt in einer dunklen Jacke und einer Wollmütze. Sie hielt eine Laterne hoch. Das Licht fiel auf ein schmales Gesicht mit einem gestutzten grauen Bart und einer runden Brille mit dünnem Goldrand.
+ERZÄHLER: Mr. Price sah die drei Jungen an. Diesmal lächelte er nicht.
+PRICE: Ach. Die jungen Forscher.
+ATMO: aus
+MUSIK: uebergang

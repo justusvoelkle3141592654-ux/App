@@ -1,0 +1,155 @@
+# Der freundliche Herr Price
+MUSIK: uebergang
+ERZÄHLER: Kapitel fünf. Der freundliche Herr Price.
+PAUSE: 0.6
+ATMO: innen
+ERZÄHLER: Bob Andrews war am nächsten Morgen schon um neun Uhr in der Stadtbibliothek von Rocky Beach. Die Bibliothek war sein zweites Zuhause. Er kannte jedes Regal, jede Schublade des alten Zettelkatalogs und jede der Bibliothekarinnen beim Vornamen. Wenn es darum ging, etwas herauszufinden, das in Büchern, Zeitungen oder Archiven verborgen lag, dann war Bob der richtige Mann.
+ERZÄHLER: Er hatte sich am Abend zuvor eine Liste gemacht. Ganz oben stand: Silbermünze 1866 – Herkunft? Darunter: Schiffsunglücke Pelikanspitze. Und darunter, mit drei Fragezeichen: Was hat Ezra Hollister gefunden???
+ERZÄHLER: Mrs. Lawson, die ältere der beiden Bibliothekarinnen, hörte sich seine Fragen an und lächelte.
+LAWSON: Schiffsunglücke an der Pelikanspitze? Da gibt es eigentlich nur eine Geschichte, die jeder hier kennt, Bob. Die Esperanza.
+BOB: Die Esperanza?
+LAWSON: Ein Segelschiff, das vor über hundertfünfzig Jahren dort draußen gesunken ist. Warte, ich habe etwas für dich.
+ERZÄHLER: Sie verschwand im Magazin und kam mit einem dicken, in Leinen gebundenen Band zurück. Es war eine Sammlung alter Zeitungsausgaben aus der Gegend, die irgendjemand vor langer Zeit zu einem Buch hatte binden lassen. Die Seiten waren gelb und brüchig, und die Schrift war winzig. Bob setzte sich an einen Tisch am Fenster, rückte seine Brille zurecht und begann zu lesen.
+ATMO: nebel
+ERZÄHLER: Es war mühsame Arbeit. Die Zeitungen waren in einer altmodischen Sprache geschrieben, mit langen Sätzen und vielen Wörtern, die heute niemand mehr benutzte. Zwischen den Berichten über Viehpreise, Kirchenbasare und neue Postkutschenverbindungen musste Bob nach jeder noch so kleinen Meldung über die Küste suchen. Zweimal glaubte er, etwas gefunden zu haben, und beide Male war es nur ein Fischkutter, der bei Nebel auf eine Sandbank gelaufen und am nächsten Tag wieder freigekommen war.
+ERZÄHLER: Mrs. Lawson brachte ihm zwischendurch ein Glas Wasser und sah ihm über die Schulter.
+LAWSON: Du bist ja richtig fleißig, Bob. In den Ferien! Die meisten Kinder in deinem Alter sitzen jetzt am Strand.
+BOB: Das ist für ein Projekt.
+ERZÄHLER: Bob sprach, ohne aufzusehen.
+LAWSON: Ein Projekt. So, so.
+ERZÄHLER: Mrs. Lawson lächelte, als wüsste sie genau, was für Projekte die drei Jungen vom Schrottplatz für gewöhnlich verfolgten. Aber sie fragte nicht weiter.
+ERZÄHLER: Und dann, auf einer Seite vom Oktober 1868, stieß Bob auf eine fette Überschrift, die quer über die halbe Seite lief.
+ATMO: hof_wind
+ERZÄHLER: Eine Stunde später radelte er so schnell zum Schrottplatz, dass er beinahe eine Katze überfuhr.
+ERZÄHLER: Justus und Peter warteten in der Zentrale. Peter trug zwei große Pflaster an den Händen und eines am Knie, und er bewegte sich ein wenig steif. Tante Mathilda hatte am Abend zuvor nur einen Blick auf ihn geworfen und dann eine Viertelstunde lang geschimpft, während sie seine Schrammen mit Jod betupfte. Die drei hatten erzählt, Peter sei beim Klettern auf den Felsen am Strand ausgerutscht. Das war nicht ganz gelogen. Aber es war auch nicht ganz die Wahrheit.
+ERZÄHLER: Justus hatte den Morgen damit verbracht, das Logbuch noch einmal Seite für Seite durchzugehen. Neben ihm auf dem Tisch lag ein Stapel Zettel, auf denen er Daten notiert und mit Pfeilen verbunden hatte. Peter hatte versucht, ihm dabei zu helfen, war aber nach zehn Minuten eingeschlafen, den Kopf auf den verschränkten Armen. Erst als draußen Bobs Fahrradklingel schepperte, fuhr er hoch.
+PETER: Ich habe nicht geschlafen. Ich habe nur mit geschlossenen Augen nachgedacht.
+JUSTUS: Natürlich.
+ERZÄHLER: Justus sprach, ohne von seinen Zetteln aufzusehen.
+JUSTUS: Und dabei hast du geschnarcht. Das ist eine ganz neue Denkmethode.
+BOB: Ich hab's! Ich weiß, woher die Münze stammt!
+ERZÄHLER: Er ließ sich auf die Sitzbank fallen und schlug sein Notizbuch auf.
+SFX: papier_blaettern
+BOB: Also. Im Oktober 1868 ist vor der Pelikanspitze ein Segelschiff gesunken. Die Esperanza. Sie kam aus Mexiko, aus der Hafenstadt Mazatlán, und war unterwegs nach Norden. An Bord waren Passagiere, Fracht und ...
+ERZÄHLER: Er machte eine bedeutungsvolle Pause.
+BOB: ... ein Schatz.
+PETER: Ein Schatz?
+BOB: Eine silberne Kirchenglocke. Sie war in Mexiko gegossen worden und sollte zu einer Mission weiter im Norden gebracht werden. Und dazu eine Kiste mit Silbermünzen, die die Gemeinde in Mexiko gespendet hatte, damit die Mission ein neues Dach bekommt. In der Nacht vom 17. auf den 18. Oktober geriet die Esperanza in einen schweren Sturm. Sie wurde gegen die Felsen der Pelikanspitze getrieben und sank. Nur drei Menschen haben überlebt. Die Glocke und die Münzen wurden nie gefunden.
+JUSTUS: Damals gab es noch gar keinen Leuchtturm an der Pelikanspitze, oder?
+BOB: Richtig! Der Leuchtturm wurde erst ein paar Jahre später gebaut. Gerade wegen des Unglücks.
+ERZÄHLER: Bob blätterte um.
+SFX: papier_blaettern
+BOB: Und jetzt kommt das Beste. Ein Artikel von 1912. Da steht, dass die Fischer an der Küste behaupten, man könne in nebligen Nächten die Glocke der Esperanza vom Meeresgrund läuten hören. Das ist natürlich eine Legende. Aber die Leute haben jahrzehntelang nach dem Schatz gesucht. Taucher, Abenteurer, Schatzjäger. Niemand hat je etwas gefunden.
+ERZÄHLER: Peter pfiff leise durch die Zähne.
+PETER: Eine silberne Glocke. Wisst ihr, was so etwas wert sein muss? Bestimmt Tausende von Dollar.
+JUSTUS: Wahrscheinlich viel mehr. Allein das Silber ist wertvoll. Aber für ein Museum oder einen Sammler wäre die Geschichte noch viel mehr wert als das Metall. Eine Glocke aus einem berühmten Wrack, über hundertfünfzig Jahre verschollen, umgeben von Legenden. So etwas gibt es nicht oft.
+PETER: Und die gehört dann dem, der sie findet?
+ERZÄHLER: Bob schüttelte den Kopf.
+BOB: Das habe ich Mrs. Lawson auch gefragt. Sie sagt, so einfach ist das nicht. Wer so etwas findet, muss es melden. Die Glocke war ein Geschenk für eine Kirchengemeinde. Da müssten sich Gerichte und Behörden darum kümmern, wem sie heute gehört.
+PETER: Schade. Ich hatte schon angefangen, mir ein neues Fahrrad auszusuchen.
+ERZÄHLER: Justus hielt die Münze ins Licht, die er aus dem Holzkästchen genommen hatte.
+JUSTUS: 1866. Zwei Jahre vor dem Untergang. Eine mexikanische Silbermünze. Kollegen, ich glaube, Ezra Hollister hat etwas gefunden, das niemand sonst je gefunden hat.
+PETER: Den Schatz der Esperanza?
+JUSTUS: Zumindest einen Teil davon. Vielleicht nur diese eine Münze. Vielleicht mehr.
+ERZÄHLER: Justus stand auf.
+JUSTUS: Bob, gibt es irgendwo noch mehr Informationen über das Schiff?
+BOB: Mrs. Lawson sagt, das Heimatmuseum hat eine ganze Abteilung über die Esperanza. Mit Fundstücken und Bildern und so. Der Leiter des Museums ist ein Experte für Schiffswracks.
+JUSTUS: Dann, machen wir einen Museumsbesuch.
+ERZÄHLER: Das Heimatmuseum von Rocky Beach befand sich in einem alten, verschnörkelten Holzhaus an der Hauptstraße, ganz in der Nähe des Rathauses. Es war über hundert Jahre alt, hatte einen kleinen Turm mit einer Wetterfahne, eine breite Veranda mit gedrechselten Säulen und Fenster mit bunten Bleiglasscheiben im oberen Rand. Ein Schild neben der Tür verkündete: HEIMATMUSEUM ROCKY BEACH – GESCHICHTE UND SEEFAHRT – EINTRITT FREI, SPENDEN ERBETEN.
+ERZÄHLER: Drinnen war es kühl und roch nach Bohnerwachs und altem Holz. Hinter einem kleinen Tisch am Eingang saß eine ältere Dame mit silbernem Haar und strickte an etwas Langem, Rotem. Ein Schild auf dem Tisch verriet ihren Namen: Mrs. Ortega, ehrenamtliche Mitarbeiterin.
+ORTEGA: Oh, Besuch! Und so junger Besuch! Wie schön. Was kann ich für euch tun?
+JUSTUS: Wir interessieren uns für die Esperanza.
+ORTEGA: Ach, die Esperanza! Da müsst ihr unbedingt mit Mr. Price sprechen. Er ist der Leiter unseres Museums, und es gibt niemanden, der mehr über dieses Schiff weiß als er. Einen Moment, ich hole ihn.
+ERZÄHLER: Während sie warteten, sahen sich die drei im Erdgeschoss um. An den Wänden hingen alte Fotografien in schwarzen Rahmen. Sie zeigten Rocky Beach, wie es vor hundert Jahren ausgesehen hatte: eine staubige Hauptstraße mit Pferdekutschen, einen hölzernen Pier mit Fischerbooten, Männer mit Strohhüten vor einem Gemischtwarenladen. Auf einem anderen Bild stand eine Gruppe von Menschen in steifen Sonntagskleidern vor einer kleinen weißen Kirche.
+ERZÄHLER: Dann blieb Justus vor einem Foto stehen, das etwas neuer war als die anderen. Es zeigte den Leuchtturm an der Pelikanspitze, frisch gestrichen und strahlend weiß. Vor der Tür stand ein junger Mann in einer dunklen Uniformjacke mit blanken Knöpfen. Er hatte die Hände auf dem Rücken verschränkt und blickte ernst in die Kamera. Unter dem Bild stand: Der neue Wärter der Pelikanspitze, 1962.
+SFX: kamera
+BOB: Das ist Ezra. Das muss er sein. Er hat 1962 angefangen. So steht es im Logbuch.
+ERZÄHLER: Sie betrachteten das Bild eine Weile. Der junge Mann sah stolz aus. Und ein klein wenig einsam.
+PETER: Komisch. Man denkt immer, alte Leute waren schon immer alt.
+ERZÄHLER: Sie verschwand durch eine Tür im hinteren Teil des Raumes. Kurz darauf hörten sie schnelle Schritte, und ein Mann kam herein. Er war ungefähr sechzig Jahre alt, schlank, mittelgroß, mit einem ordentlich gestutzten grauen Bart und einer runden Brille mit dünnem Goldrand. Er trug trotz der Wärme ein Tweedjackett mit Lederflicken an den Ellbogen und eine dunkelrote Fliege. Seine Augen hinter der Brille waren hellwach und freundlich.
+SFX: kies_schritte
+PRICE: Junge Freunde der Seefahrtsgeschichte!
+ERZÄHLER: Mr. Price streckte ihnen die Hand entgegen.
+PRICE: Leonard Price. Es ist mir eine große Freude. Ihr glaubt gar nicht, wie selten junge Menschen sich heute noch für die Vergangenheit interessieren. Mrs. Ortega sagt, ihr wollt etwas über die Esperanza wissen?
+ERZÄHLER: Justus stellte sich und seine Freunde vor. Er erwähnte nicht, dass sie Detektive waren. Er sagte nur, dass sie ein Ferienprojekt über die Geschichte von Rocky Beach machten.
+PRICE: Wunderbar, wunderbar. Kommt mit. Ich zeige euch alles.
+ATMO: nacht_grillen
+ERZÄHLER: Die Abteilung über die Esperanza befand sich in einem eigenen Raum im ersten Stock. An der Wand hing ein großes Ölgemälde. Es zeigte ein dreimastiges Segelschiff in einem gewaltigen Sturm. Riesige Wellen türmten sich um das Schiff herum auf, die Segel waren zerfetzt, und im Hintergrund ragten dunkle Felsen aus dem Wasser. Unter dem Bild stand auf einem kleinen Messingschild: Die Esperanza in ihrer letzten Nacht. Unbekannter Maler, um 1870.
+PRICE: Das ist die einzige Darstellung des Schiffes, die wir haben. Gemalt nach den Beschreibungen der Überlebenden. Die Esperanza war ein Frachtsegler mit drei Masten, gebaut in San Francisco, betrieben von einer mexikanischen Handelsgesellschaft. Sie hatte einundzwanzig Menschen an Bord, als sie sank.
+ERZÄHLER: Er führte sie zu einer gläsernen Vitrine in der Mitte des Raumes. Darin lagen auf dunkelblauem Samt verschiedene Gegenstände: eine verbeulte Schiffslaterne aus Kupfer, ein Stück von einem hölzernen Steuerrad, eine rostige Kanonenkugel, ein paar Porzellanscherben und ein Sextant, ein Instrument aus Messing, mit dem Seefahrer früher ihre Position bestimmt hatten. Neben jedem Gegenstand stand ein kleines Kärtchen. Die Kärtchen waren mit der Hand beschriftet, in einer schönen, geschwungenen, altmodischen Schrift.
+ERZÄHLER: Bob beugte sich über die Vitrine. Die Schrift auf den Kärtchen gefiel ihm. Sie sah aus wie in einem alten Buch, mit langen Schleifen an den Buchstaben, und sie war mit brauner Tinte geschrieben, was gut zu den alten Gegenständen passte. Dann fiel ihm noch etwas anderes auf. Am Sextanten, an der Stelle, wo der bewegliche Arm befestigt war, saß eine kleine Schraube. Sie glänzte. Sie glänzte viel mehr als der Rest des alten, dunkel angelaufenen Instruments.
+BOB: Diese Schraube da. Die sieht ganz neu aus.
+ERZÄHLER: Mr. Price warf einen kurzen Blick darauf.
+PRICE: Gut beobachtet, junger Mann! Der Sextant wurde erst vor Kurzem restauriert. Wir mussten einige Teile ersetzen, die völlig verrostet waren. Das gehört zur Pflege einer Sammlung dazu. Ihr habt ein scharfes Auge.
+JUSTUS: Wurden diese Sachen aus dem Wrack geborgen?
+PRICE: Einige davon. Die Laterne und das Steuerrad wurden damals am Strand angespült. Die Kanonenkugel hat ein Taucher in den Fünfzigerjahren gefunden. Aber das Wrack selbst ...
+ERZÄHLER: Mr. Price seufzte.
+PRICE: Das Wrack selbst wurde nie entdeckt. Die Strömungen an der Pelikanspitze sind tückisch. Was dort sinkt, wird zerschmettert, verstreut und vom Sand begraben.
+PETER: Und der Schatz? Die silberne Glocke?
+ERZÄHLER: Mr. Price lächelte.
+PRICE: Ah, ihr kennt also die Legende. Die Glocke der Esperanza. Sie soll so schön geklungen haben wie keine zweite Glocke an der ganzen Küste. Und manche alten Fischer schwören noch heute, dass man sie in nebligen Nächten aus der Tiefe läuten hört.
+ERZÄHLER: Er schüttelte den Kopf.
+PRICE: Unsinn natürlich. Romantischer Unsinn. Die Glocke ist verloren. Wie die Münzen.
+ERZÄHLER: Justus zögerte einen Moment. Dann griff er in die Tasche und holte das kleine Holzkästchen heraus.
+JUSTUS: Mr. Price, könnten Sie sich vielleicht das hier ansehen?
+ERZÄHLER: Er öffnete das Kästchen. Als Mr. Price die Münze sah, veränderte sich sein Gesicht. Seine Augen wurden groß, und für einen Moment stand er ganz still. Dann zog er, langsam und beinahe feierlich, ein Paar dünne weiße Baumwollhandschuhe aus der Tasche seines Jacketts, streifte sie über und nahm die Münze behutsam zwischen Daumen und Zeigefinger. Mit der anderen Hand holte er eine Lupe hervor.
+ERZÄHLER: Peter warf Justus einen schnellen Blick zu. Justus verzog keine Miene.
+PRICE: Mexikanische Prägung. Ein Peso, 1866. Geprägt in ... ja ... in Guanajuato. Ausgezeichneter Zustand, bedenkt man das Alter.
+ERZÄHLER: Er sah auf.
+PRICE: Woher habt ihr das?
+BOB: Aus dem Nachlass von Ezra Hollister. Dem Leuchtturmwärter. Justus' Onkel hat die Sachen gekauft.
+PRICE: Ezra Hollister!
+ERZÄHLER: Mr. Price ließ die Lupe sinken.
+PRICE: Natürlich. Der gute alte Ezra. Ich kannte ihn, wisst ihr. Ich habe ihn ein paarmal besucht, wegen der Geschichte des Leuchtturms. Wir wollten hier im Museum eine Ausstellung darüber machen. Ein verschlossener Mann. Sehr verschlossen. Aber ein echtes Original.
+ERZÄHLER: Er seufzte.
+PRICE: Schade, dass er nicht mehr lebt.
+PETER: Haben Sie Handschuhe immer dabei?
+ERZÄHLER: Mr. Price lachte.
+PRICE: Immer! Das gehört bei uns Museumsleuten dazu. Archivhandschuhe. Damit das Fett und der Schweiß unserer Finger nicht die wertvollen Gegenstände beschädigen. Jeder Restaurator, jeder Archivar, jeder Juwelier trägt so etwas. Ich habe eine ganze Schachtel davon in meinem Büro.
+ERZÄHLER: Er legte die Münze vorsichtig in das Kästchen zurück.
+PRICE: Was hat Ezra denn sonst noch hinterlassen? So eine alte Seemannskiste ist ja oft voller Schätze. Seekarten, Logbücher, ein alter Messingschlüssel, Briefe ...
+ERZÄHLER: In diesem Augenblick krachte es unten im Erdgeschoss. Geschirr klirrte, und Mrs. Ortega stieß einen kleinen Schrei aus.
+SFX: geschirr
+ORTEGA: Oh nein! Oh je, oh je! Mr. Price, das Tablett!
+ERZÄHLER: Mr. Price verdrehte die Augen.
+PRICE: Entschuldigt mich einen Moment.
+ERZÄHLER: Er eilte die Treppe hinunter.
+SFX: schritte_treppe
+ERZÄHLER: Die drei Jungen blieben allein im Ausstellungsraum. Bob ging an der Wand entlang. Zwischen dem Gemälde und einem Fenster war ein großes, helles Rechteck auf der dunklen Holzvertäfelung zu sehen, ein Fleck, an dem die Wand weniger verblichen war als ringsum. Ein kleines Schild darunter sagte: Karte der Pelikanspitze mit vermuteter Untergangsstelle der Esperanza, 1869. Darunter hing ein Zettel: Zur Zeit in Restaurierung.
+BOB: Hier hat eine Karte gehangen. Eine Karte von der Untergangsstelle.
+JUSTUS: Interessant.
+ERZÄHLER: Mr. Price kam zurück, ein wenig außer Atem.
+PRICE: Verzeihung. Mrs. Ortega ist eine herzensgute Seele, aber manchmal ein bisschen ungeschickt. Wo waren wir? Ach ja. Ezras Nachlass.
+BOB: Es gab ein Logbuch.
+JUSTUS: Bob.
+ERZÄHLER: Aber Mr. Price hatte es schon gehört.
+PRICE: Ein Logbuch?
+ERZÄHLER: Er beugte sich vor.
+PRICE: Das Wachbuch des Leuchtturms? Das ist ja fantastisch! Das ist ein historisches Dokument ersten Ranges! Darin könnten Dinge stehen, die für die Geschichte von Rocky Beach unglaublich wertvoll sind. Ich würde es mir sehr gern einmal ansehen. Natürlich nur, wenn dein Onkel einverstanden ist, Justus. Ich könnte es auch fachgerecht konservieren lassen. Alte Bücher sind empfindlich.
+JUSTUS: Ich frage meinen Onkel.
+PRICE: Tu das, tu das.
+ERZÄHLER: Mr. Price zog eine Visitenkarte aus der Brusttasche und reichte sie Justus.
+PRICE: Hier, meine Nummer. Ruft mich jederzeit an. Und seid vorsichtig mit dem Buch. Wenn bekannt wird, dass Ezra Hollister etwas mit der Esperanza zu tun hatte, dann werden die Schatzjäger kommen. Glaubt mir, ich habe das schon erlebt. Solche Leute sind nicht immer nett.
+ERZÄHLER: Er senkte die Stimme.
+PRICE: Und wenn ich euch einen Rat geben darf: Haltet euch von diesem Fischer fern. Dorsey. Er hat Ezra in den letzten Jahren ständig bedrängt. Ich habe selbst gesehen, wie er bei ihm vor der Tür stand und herumgeschrien hat. Ich weiß nicht, was er wollte. Aber gut war es sicher nicht.
+ERZÄHLER: Die drei Detektive bedankten sich und verabschiedeten sich. Mrs. Ortega winkte ihnen fröhlich nach, eine Scherbe der zerbrochenen Teetasse noch in der Hand.
+ERZÄHLER: Auf dem Weg nach draußen kamen sie an Mrs. Ortega vorbei, die auf den Knien lag und mit einem Handfeger die Scherben einer Teetasse zusammenkehrte. Bob half ihr, die letzten Splitter unter einem Schrank hervorzuholen.
+ORTEGA: Danke, mein Junge.
+ERZÄHLER: Mrs. Ortega richtete sich ächzend auf.
+ORTEGA: Ich bin so ungeschickt geworden. Und dann ausgerechnet die gute Tasse.
+ERZÄHLER: Sie seufzte.
+ORTEGA: Mr. Price arbeitet so hart. Er ist fast jeden Abend noch hier, bis spät in die Nacht. Restauriert, katalogisiert, schreibt Schilder. Ich sage ihm immer, er soll sich schonen. Aber er hört ja nicht auf mich.
+ATMO: hof_wind
+ERZÄHLER: Draußen auf der Straße blieb Peter stehen.
+PETER: Habt ihr die Handschuhe gesehen? Genau dieselben wie der Handschuh, den der Einbrecher verloren hat.
+JUSTUS: Ich habe sie gesehen. Aber Kommissar Reynolds hat recht. Solche Handschuhe benutzen sehr viele Leute. Das allein beweist gar nichts.
+BOB: Er war ganz schön scharf auf das Logbuch.
+JUSTUS: Er ist Museumsleiter. Für ihn ist das Logbuch ein wertvolles historisches Dokument. Es wäre seltsam, wenn er sich nicht dafür interessieren würde.
+ERZÄHLER: Justus steckte die Visitenkarte ein.
+JUSTUS: Aber was er über Hank Dorsey gesagt hat, das ist wichtig. Dorsey hat uns gestern weggeschickt. Und jetzt erfahren wir, dass er Ezra bedrängt hat.
+PETER: Also ist Dorsey unser Hauptverdächtiger?
+JUSTUS: Einer von mehreren. Und heute Nachmittag sprechen wir mit jemandem, der Ezra besser kannte als jeder andere.
+BOB: Mit Gloria Hollister.
+ERZÄHLER: Justus nickte und berührte die Innentasche seiner Jacke, in der noch immer der versiegelte Brief steckte.
+ATMO: aus
+MUSIK: uebergang

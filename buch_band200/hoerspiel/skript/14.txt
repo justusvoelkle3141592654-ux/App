@@ -1,0 +1,152 @@
+# Wo das Wasser steigt
+MUSIK: uebergang
+ERZÄHLER: Kapitel vierzehn. Wo das Wasser steigt.
+PAUSE: 0.6
+JUSTUS: Teilen wir uns auf. Ich leuchte, ihr tastet. Peter, du nimmst die linke Wand. Bob, die rechte. Ich gehe in der Mitte. Wir suchen eine Öffnung in der Decke. Eine Spalte, ein Loch, irgendetwas, das nach oben führt. Und Eisenstangen. Sprossen.
+ERZÄHLER: Sie begannen zu suchen. Das winzige Licht der Schlüsselbundlampe huschte über den Fels. Nasse, schwarze Wände. Vorsprünge, auf denen Algen wuchsen. Risse, aber nur fingerbreit. Eine Krabbe, die erschrocken davonkroch. Peter tastete sich an der linken Wand entlang, mit beiden Händen, Zentimeter für Zentimeter, so hoch er reichen konnte. Bob machte es genauso auf der rechten Seite. Seine Brille beschlug in der feuchten Kälte, und er nahm sie ab und steckte sie in die Brusttasche.
+ATMO: hoehle
+ERZÄHLER: Hinter ihnen rauschte und gurgelte es. Das Wasser hatte den Sandboden der Kammer erreicht. Es floss in einer flachen, breiten Zunge durch das Gitter herein, verteilte sich über den Boden, sickerte in den Sand, zog sich zurück und kam wieder. Jedes Mal ein wenig weiter. Jedes Mal ein wenig höher.
+PETER: Nichts. Hier ist nichts. Nur Fels.
+BOB: Hier auch nicht.
+MUSIK: spannung
+ERZÄHLER: Justus stand in der Mitte der Kammer und leuchtete die Decke ab. Sie war hoch und gewölbt und verschwand oberhalb des schwachen Lichtkegels in völliger Dunkelheit. Man konnte nicht sehen, ob es dort oben eine Öffnung gab.
+JUSTUS: Denkt nach. Denk nach, Justus. Die Skizze.
+ERZÄHLER: Er zog die zusammengefaltete Kopie von Ezras Zeichnung aus der Jackentasche und hielt sie ins Licht. Das Meer. Der Gang. Das Gitter. Die Kammer. Und die Linie mit den Sprossen. Sie ging nicht aus der Mitte der Kammer nach oben. Sie ging von ihrem hinteren Ende aus. Von der Seite, die dem Gitter gegenüberlag. Und ganz unten, wo die Linie begann, hatte Ezra einen kleinen, waagerechten Strich gezeichnet, der wie eine Stufe aussah.
+SFX: leiter
+JUSTUS: Die Rückwand! Ganz hinten! Und irgendwo ein Vorsprung, wie eine Stufe!
+ERZÄHLER: Sie stolperten zur Rückwand der Kammer. Das Wasser schwappte inzwischen um ihre Knöchel, eiskalt, und füllte ihre Turnschuhe. Die Rückwand sah aus wie alle anderen Wände. Fels, Algen, Muscheln. Aber ungefähr in Hüfthöhe zog sich ein breiter, flacher Felsvorsprung an ihr entlang, und an seinem rechten Ende, wo er in eine Ecke der Kammer überging, war die Wand dahinter merkwürdig dunkel. Nicht nass-schwarz wie der übrige Fels. Sondern dunkel wie ein Loch.
+SFX: welle
+ERZÄHLER: Peter kletterte auf den Vorsprung und streckte den Arm in die Dunkelheit. Seine Hand griff ins Leere. Dann stieß sie gegen etwas Hartes, Kaltes, Rundes.
+PETER: Eisen! Hier ist eine Stange! Eine Sprosse! Und darüber noch eine!
+ERZÄHLER: Justus leuchtete hinauf. Hinter dem Vorsprung, versteckt in der Ecke der Kammer, wo man sie von vorne niemals hätte sehen können, öffnete sich ein schmaler Spalt im Fels. Ein Kamin, senkrecht, kaum breiter als ein Mensch, der sich nach oben in der Schwärze verlor. Und in die Wand des Kamins waren eiserne Sprossen eingelassen, eine über der anderen, dick mit Rost bedeckt.
+SFX: leiter
+BOB: Der Schacht. Ezras Notausgang.
+ERZÄHLER: Ein Schwall Wasser brach durch das Gitter herein, viel größer als die vorherigen, und rauschte durch die Kammer. Es spritzte bis zu ihren Knien hinauf. Bob schrie auf, als er beinahe das Gleichgewicht verlor.
+SFX: welle
+JUSTUS: Hinauf! Peter zuerst. Du bist der beste Kletterer. Nimm das Seil mit.
+ERZÄHLER: Peter hatte die Seilrolle die ganze Zeit nicht losgelassen, seit er sie vom Boden aufgehoben hatte, nachdem Sandoval sie dorthin geworfen hatte. Er hängte sie sich wieder über die Schulter. Dann griff er nach der ersten Sprosse, zog sich hoch, setzte den Fuß auf den Vorsprung und schob sich in den Kamin.
+SFX: leiter
+ERZÄHLER: Es war eng. Viel enger, als es von unten ausgesehen hatte. Peters Schultern streiften auf beiden Seiten den Fels. Der Rücken drückte gegen die eine Wand, die Knie gegen die andere. Die Sprossen waren glitschig und kalt, und der Rost bröckelte unter seinen Fingern. Aber sie hielten.
+SFX: leiter
+PETER: Es geht!
+ERZÄHLER: Seine Stimme klang dumpf und hohl.
+PETER: Bob, komm nach! Halt dich immer mit beiden Händen fest!
+ERZÄHLER: Bob kletterte hinter ihm in den Schacht. Justus kam als Letzter. Er klemmte die kleine Lampe zwischen die Zähne, damit er beide Hände frei hatte, und zog sich auf die erste Sprosse. Unter ihm schwappte das Wasser über den Vorsprung, auf dem er gerade noch gestanden hatte.
+SFX: leiter
+MUSIK: spannung
+ERZÄHLER: Sie kletterten. Sprosse um Sprosse. Die Dunkelheit war vollkommen, bis auf den winzigen Lichtfleck, den Justus' Lampe auf Bobs Turnschuhe warf. Es war still bis auf ihr Keuchen, das Kratzen ihrer Schuhe am Fels und das ferne, dumpfe Brausen des Meeres unter ihnen. Wasser tropfte von oben auf ihre Köpfe. Die Luft war feucht und roch nach Salz und nach Eisen.
+SFX: leiter
+BOB: Wie weit noch?
+PETER: Weiß nicht. Ich sehe nichts. Ich ...
+ERZÄHLER: Ein Knirschen. Ein Ruck. Ein metallisches Klirren, das durch den ganzen Schacht hallte, und dann ein dumpfer Aufprall tief unten im Wasser.
+BOB: Peter!
+ERZÄHLER: Das riefen Bob und Justus gleichzeitig.
+PETER: Ich bin okay! Eine Sprosse ist rausgebrochen! Ich hab mich an der darüber festgehalten! Aber hier fehlt jetzt eine. Der Abstand ist riesig. Bob kommt da nicht ran!
+JUSTUS: Das Seil! Peter, binde das Seil an einer Sprosse über dir fest und lass es runter!
+ERZÄHLER: Es dauerte eine Ewigkeit. Sie hörten, wie Peter über ihnen hantierte, wie er fluchte, wie das Seil an Fels schabte. Dann kam das Ende des Seils von oben herab und streifte Bobs Gesicht.
+PETER: Ich hab einen Knoten gemacht! Einen richtigen Seemannsknoten, den hat mir mein Vater beigebracht. Bob, binde dir das Seil um den Bauch! Wenn du abrutschst, halte ich dich!
+ERZÄHLER: Mit klammen, zitternden Fingern band Bob sich das Seil um die Taille. Justus half ihm von unten, so gut es ging, eine Hand an der Sprosse, die Lampe im Mund. Dann kletterte Bob weiter. An der Stelle, wo die Sprosse fehlte, musste er sich mit den Füßen gegen die Wand stemmen und sich hochschieben. Er streckte die Hand aus, so weit er konnte. Seine Fingerspitzen berührten die nächste Sprosse. Er griff zu. Er rutschte ab.
+SFX: leiter
+ERZÄHLER: Für einen schrecklichen Augenblick hing Bob nur am Seil, die Beine strampelnd im Leeren. Dann straffte sich das Seil, und Peters Stimme dröhnte von oben.
+PETER: Ich hab dich! Ich hab dich, Bob!
+ERZÄHLER: Bob fand mit den Füßen Halt. Er griff noch einmal zu. Diesmal hielt er fest.
+ERZÄHLER: Justus folgte. Er war schwerer als Bob, und die Lücke war groß, aber er hatte einen Vorteil: Er hatte gesehen, wie Bob es gemacht hatte. Er stemmte sich gegen die Wand, zog sich am Seil hoch und erreichte die nächste Sprosse.
+SFX: glocke
+ATMO: meer
+ERZÄHLER: Unter ihm hörte er etwas Neues. Ein Gurgeln. Ein Rauschen. Er sah hinunter, und im schwachen Schein seiner Lampe glitzerte tief unten im Schacht Wasser. Es stand nicht still. Es stieg. Mit jeder Welle, die draußen gegen die Klippen donnerte, wurde es in den Schacht hinaufgedrückt und fiel wieder zurück, wie in einer riesigen Spritze. Und jedes Mal kam es ein Stück höher.
+PETER: Weiter! Schneller!
+ERZÄHLER: Sie kletterten weiter. Die Muskeln in ihren Armen brannten. Ihre Finger waren taub vor Kälte. Bob zählte die Sprossen laut, um nicht nachzudenken. Bei vierzig hörte er auf zu zählen.
+SFX: leiter
+BOB: Erzähl irgendwas, Peter. Irgendwas. Damit ich nicht nach unten denke.
+PETER: Was denn?
+BOB: Egal. Irgendwas.
+ERZÄHLER: Peter überlegte.
+PETER: Okay. Weißt du, was ich als Erstes mache, wenn wir hier rauskommen? Ich esse drei Stücke von Tante Mathildas Kirschkuchen. Nein, vier. Und dann lege ich mich in die Badewanne, bis ich aussehe wie eine Rosine. Und dann schlafe ich zwei Tage lang.
+BOB: Ich nehme fünf Stücke. Und ich will nie wieder etwas mit Höhlen zu tun haben.
+PETER: Und du, Just?
+JUSTUS: Ich? Ich will nachdenken. Da ist etwas, das ich noch nicht verstanden habe.
+PETER: Typisch.
+ERZÄHLER: Aber es klang beinahe wie ein Lachen.
+ERZÄHLER: Dann rief Peter.
+PETER: Ende! Hier ist das Ende! Über mir ist eine Platte! Aus Eisen!
+ATMO: hoehle
+ERZÄHLER: Justus schob sich so weit hinauf, wie es ging, bis er direkt unter Bob war, und leuchtete an ihm vorbei nach oben. Peter klammerte sich an die oberste Sprosse. Über seinem Kopf schloss eine eiserne Platte den Schacht ab, rund und schwer, mit Nieten am Rand.
+SFX: leiter
+ERZÄHLER: Peter drückte mit dem Rücken dagegen. Mit aller Kraft. Er drückte, bis ihm die Adern am Hals hervortraten. Die Platte bewegte sich nicht. Nicht einen Millimeter.
+PETER: Sie ist zu! Sie ist verschlossen! Wir kommen nicht raus!
+JUSTUS: Peter.
+MUSIK: spannung
+ERZÄHLER: Justus sprach, und seine Stimme klang plötzlich ganz ruhig.
+JUSTUS: Leuchte dir die Platte an. Genau in der Mitte. Was siehst du?
+ERZÄHLER: Er reichte die kleine Lampe an Bob weiter, und Bob reichte sie an Peter. Peter leuchtete. In der Mitte der eisernen Platte war ein Schlüsselloch. Ein Loch, das durch die ganze Platte hindurchging, sodass man von oben und von unten aufschließen konnte. Und um das Schlüsselloch herum war etwas in das Eisen eingeschlagen. Ein kleiner Anker. Und eine Zahl.
+ERZÄHLER: Eine 7.
+PETER: Ein Anker. Und eine Sieben.
+ERZÄHLER: Justus bückte sich, so gut es in der Enge ging, und zog seinen rechten Turnschuh aus. Unter seiner Ferse, zwischen Socke und Sohle, lag der Messingschlüssel. Er hatte einen roten Abdruck in seinem Fuß hinterlassen. Justus hielt ihn hoch.
+JUSTUS: Ezra hat uns den Schlüssel hinterlassen. Nicht für den Schatz. Für den Weg nach draußen.
+ERZÄHLER: Er reichte den Schlüssel an Bob.
+JUSTUS: Nicht fallen lassen. Bitte. Was auch immer passiert. Nicht fallen lassen.
+ERZÄHLER: Bob nahm den Schlüssel mit beiden Händen, als wäre er aus Glas, und reichte ihn langsam, ganz langsam, nach oben an Peter. Peters Finger schlossen sich darum.
+ERZÄHLER: Er steckte den Schlüssel in das Loch. Er passte. Er versuchte, ihn zu drehen. Nichts. Der Schlüssel klemmte. Rost, Salz, Jahre ohne Benutzung.
+PETER: Er dreht sich nicht!
+JUSTUS: Hin und her bewegen! Ganz vorsichtig! Nicht mit Gewalt, sonst bricht er ab!
+ERZÄHLER: Unter ihnen rauschte das Wasser im Schacht. Ein kalter Spritzer traf Justus an den Knöcheln.
+ERZÄHLER: Peter bewegte den Schlüssel hin und her. Ein kleines Stück nach links. Ein kleines Stück nach rechts. Er spürte, wie der Rost im Schloss knirschte. Nach links. Nach rechts. Ein bisschen weiter. Er biss die Zähne zusammen. Und dann, mit einem lauten, metallischen Klacken, das wie ein Schuss durch den Schacht hallte, drehte sich der Schlüssel ganz herum.
+SFX: metall_klicken
+PETER: Offen! Es ist offen!
+ERZÄHLER: Er stemmte sich mit dem Rücken gegen die Platte. Sie bewegte sich. Ein Spalt öffnete sich, ein schmaler Spalt, durch den kühle, trockene Luft hereinströmte. Aber dann stockte die Platte. Etwas lag darauf. Etwas Schweres.
+PETER: Da liegt was drauf!
+ERZÄHLER: Bob kletterte so dicht hinter ihn, wie es ging, und stemmte die Hände gegen die Platte. Justus drückte gegen Bobs Füße. Alle drei drückten. Und mit einem langen Schaben, einem Poltern und einem Scheppern, als würde oben eine ganze Werkzeugkiste umkippen, klappte die Platte auf.
+ERZÄHLER: Peter zog sich hinaus. Dann reichte er die Hand hinunter und zog Bob heraus. Dann zogen beide Justus herauf.
+ERZÄHLER: Sie lagen auf einem kalten Steinboden, der mit Sand und Staub bedeckt war, und keuchten. Um sie herum lagen umgekippte Werkzeugkisten, eine verschüttete Schachtel mit Schrauben und eine alte, zusammengeknüllte Plane, die über der Klappe gelegen hatte. Es war dunkel, aber nicht so dunkel wie in der Höhle. Durch zwei schmale Fenster fiel ein schwacher, grauer Schimmer. Und vor ihnen, in der Mitte des runden Raumes, schraubte sich eine eiserne Wendeltreppe in die Höhe.
+BOB: Der Leuchtturm. Wir sind im Leuchtturm.
+PETER: Die Klappe war die ganze Zeit hier.
+ERZÄHLER: Peter starrte auf die eiserne Platte.
+PETER: Unter der Plane. Wir sind am Dienstag praktisch darübergelaufen.
+MUSIK: spannung
+ERZÄHLER: Bob begann zu lachen. Er wusste selbst nicht, warum. Er saß auf dem staubigen Boden, nass bis auf die Haut, ohne Brille, mit zerschrammten Händen, und lachte, bis ihm die Tränen kamen. Peter starrte ihn an, und dann musste er auch lachen. Es war kein fröhliches Lachen. Es war das Lachen, das kommt, wenn eine sehr große Angst plötzlich vorbei ist und der Körper nicht weiß, wohin mit all dem, was übrig bleibt.
+ERZÄHLER: Justus lachte nicht. Er kniete neben der offenen Klappe und blickte hinunter in den Schacht. Tief unten, kaum noch zu erkennen, gurgelte und schäumte das Wasser. Er zog den Messingschlüssel aus dem Schloss, betrachtete ihn einen Moment und steckte ihn dann sehr sorgfältig in seine Brusttasche. Dann klappte er die schwere Eisenplatte zu.
+BOB: Danke, Ezra.
+ERZÄHLER: Bob holte seine Brille aus der Brusttasche, putzte sie am nassen T-Shirt, was nichts half, und setzte sie wieder auf.
+BOB: Ich hätte nie gedacht, dass ich mich einmal so freuen würde, diesen Turm wiederzusehen.
+ERZÄHLER: Justus war schon aufgestanden. Seine Beine zitterten, und seine Kleider klebten nass und kalt am Körper.
+JUSTUS: Kommt. Wir sind noch nicht fertig.
+ATMO: nebel
+ERZÄHLER: Die Tür des Turms war nicht verriegelt. Sie traten hinaus in die Nacht. Der Nebel war noch dichter geworden. Er lag wie eine graue Wand um den Turm, so dicht, dass man nicht einmal das Wärterhaus sehen konnte, das doch nur ein paar Schritte entfernt war. Irgendwo hinter dem Nebel stand der Vollmond, ein bleicher, verschwommener Fleck.
+SFX: kies_schritte
+ERZÄHLER: Sie lauschten. Von Norden, vom Meer her, hörten sie leise und gedämpft das Brummen eines Außenbordmotors, das sich entfernte. Sandoval. Und vom Schotterweg her kam kein Geräusch. Der grüne Kombi war fort.
+SFX: boot_motor
+BOB: Sie sind weg. Beide. Mit allem. Mit meinem Handy, mit den Funkgeräten, mit unseren Fotos.
+PETER: Wie spät ist es?
+ERZÄHLER: Justus sah auf seine Uhr. Das Glas war beschlagen, aber er konnte die Zeiger erkennen.
+JUSTUS: Fünf nach zwölf.
+PETER: Und wo ist Kommissar Reynolds? Er wollte um Viertel vor zwölf hier sein!
+JUSTUS: Der Nebel. Vielleicht ist er aufgehalten worden.
+ERZÄHLER: Er sah sich um.
+JUSTUS: Wir müssen ihm ein Zeichen geben. Ihm und allen anderen. Damit sie wissen, dass hier etwas passiert ist.
+BOB: Wie denn? Keine Lampe, kein Handy, kein Funkgerät. Und bei dem Nebel würde man ein Licht sowieso nicht sehen.
+MUSIK: spannung
+ERZÄHLER: Justus antwortete nicht. Er hatte sich umgedreht und sah auf den hölzernen Glockenstuhl neben der Tür. Auf die schwarze Glocke, die still unter ihrem kleinen Dach hing, das Seil schlaff herabhängend. Und in seinem Kopf, ganz plötzlich, fügte sich alles zusammen. Wie Teile eines Puzzles, die man lange falsch herum gehalten hat und die auf einmal ganz von selbst ineinanderpassen.
+ERZÄHLER: Wenn Nebel kommt, ruft sie. Hör ihr zu.
+ERZÄHLER: Die Stimme der Esperanza ruft noch heute, wenn Nebel kommt.
+ERZÄHLER: Was ich gefunden habe, ist nicht hier. Es war nie für die Dunkelheit bestimmt.
+ERZÄHLER: Die schönste Stimme an der ganzen Küste.
+ERZÄHLER: Unter der schwarzen Farbe glänzt es hell. Messing rostet nicht.
+JUSTUS: Peter. Läute die Glocke.
+PETER: Was?
+JUSTUS: Läute die Glocke! Morsezeichen! Drei kurz, drei lang, drei kurz! S-O-S! Immer wieder! So laut du kannst!
+ERZÄHLER: Peter verstand. Er sprang zum Glockenstuhl, packte das Seil mit beiden Händen und zog.
+ERZÄHLER: Bong. Bong. Bong. Dreimal kurz. Der Ton war hell, klar, rein. Er durchschnitt den Nebel wie ein Messer.
+SFX: glocke
+ATMO: meer
+ERZÄHLER: Booong. Booong. Booong. Dreimal lang. Der Ton schwoll an und schwebte über die Klippen, über die Bucht, hinaus aufs Meer.
+ERZÄHLER: Bong. Bong. Bong.
+SFX: glocke
+ERZÄHLER: Und wieder. Und wieder. Peter läutete, bis seine aufgeschürften Hände brannten. Dann übernahm Bob, dann Justus, dann wieder Peter. Drei kurz, drei lang, drei kurz. Die Glocke sang in den Nebel hinein, über die ganze Küste, und es war, als hätte sie nur darauf gewartet. Als hätte sie über hundertfünfzig Jahre lang auf diese eine Nacht gewartet.
+SFX: glocke
+ERZÄHLER: Justus stand neben dem Glockenstuhl und lauschte, und ihm liefen Tränen über das Gesicht, ohne dass er genau wusste, warum.
+BOB: Die Stimme der Esperanza.
+ERZÄHLER: Und dann, nach Minuten, die sich wie Stunden anfühlten, sahen sie Licht im Nebel. Zwei verschwommene, gelbe Kugeln, die den Schotterweg entlangkamen und größer wurden. Und dahinter, zuckend, ein blaues Licht. Und dann hörten sie eine Stimme, eine tiefe, vertraute, atemlose Stimme, die durch den Nebel rief:
+REYNOLDS: Justus! Peter! Bob! Seid ihr das? Seid ihr da?
+BOB: Hier! Hier sind wir, Herr Kommissar! Hier!
+ATMO: aus
+MUSIK: uebergang

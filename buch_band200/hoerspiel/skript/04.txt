@@ -1,0 +1,148 @@
+# Eingeschlossen
+MUSIK: uebergang
+ERZÄHLER: Kapitel vier. Eingeschlossen.
+PAUSE: 0.6
+ERZÄHLER: Eine ganze Weile sagte keiner ein Wort. Peter lehnte mit dem Rücken an der schweren Tür und atmete schnell. Bob starrte auf sein nutzloses Handy, als könne er es mit bloßer Willenskraft dazu bringen, doch noch ein Netz zu finden. Justus stand in der Mitte des runden Raumes, die Augen halb geschlossen, und knetete mit Daumen und Zeigefinger seine Unterlippe. Das tat er immer, wenn er angestrengt nachdachte.
+PETER: Okay. Okay. Keine Panik. Irgendwann wird uns jemand vermissen. Tante Mathilda wird sich wundern, wo wir bleiben, und dann ...
+BOB: Tante Mathilda glaubt, wir sind am Strand. Das haben wir ihr gesagt.
+ERZÄHLER: Peter schloss die Augen.
+PETER: Ach ja. Richtig.
+BOB: Und selbst wenn sie uns sucht, wer kommt schon auf die Idee, in einem abgesperrten Leuchtturm nachzusehen?
+PETER: Hank Dorsey vielleicht. Er weiß, dass wir hier oben sind.
+JUSTUS: Und genau deshalb, sollten wir uns nicht darauf verlassen, dass er uns hilft. Wir wissen nicht, wer die Tür verriegelt hat. Es könnte jeder gewesen sein. Auch er.
+ERZÄHLER: Peter schluckte. Daran hatte er noch gar nicht gedacht.
+ERZÄHLER: Trotzdem versuchten sie es zuerst mit der Tür. Bob durchsuchte die alten Werkzeugkisten an der Wand. Er fand einen Hammer ohne Stiel, ein paar verbogene Schraubenzieher, eine Rolle Draht und eine Dose mit Nägeln, die so verrostet waren, dass sie zu einem einzigen braunen Klumpen zusammengebacken waren. Peter klemmte den längsten Schraubenzieher in den Spalt zwischen Tür und Rahmen und drückte mit aller Kraft. Der Schraubenzieher bog sich. Die Tür bewegte sich keinen Millimeter.
+JUSTUS: Das hat keinen Sinn. Der Riegel draußen ist aus Eisen. Wir müssten die halbe Tür zertrümmern.
+ATMO: meer
+ERZÄHLER: Dann versuchten sie es mit Rufen. Sie stellten sich an eines der schmalen Fenster, das zur Bucht hinunterzeigte, und schrien alle drei gleichzeitig, so laut sie konnten.
+PETER: Hilfe! Hallo! Wir sind im Leuchtturm eingesperrt!
+ERZÄHLER: Sie lauschten. Von unten kam nur das gleichmäßige Rauschen der Brandung. Der Wind trug ihre Stimmen in die falsche Richtung, hinaus aufs Meer, und die dicken Mauern des Turms schluckten den Rest.
+BOB: Er kann uns nicht hören. Oder er will uns nicht hören.
+JUSTUS: Wir müssen uns selbst befreien. Kollegen, lasst uns die Lage analysieren. Die Tür ist von außen verriegelt. Sie ist zu stark, um sie aufzubrechen. Es gibt keinen zweiten Ausgang. Bleiben die Fenster.
+PETER: Die Fenster sind schmaler als ein Briefkasten.
+JUSTUS: Nicht alle.
+ERZÄHLER: Justus deutete hinauf, die Wendeltreppe entlang.
+JUSTUS: Als wir hinaufgestiegen sind, ist mir etwas aufgefallen. Die Fenster sind unterschiedlich groß. Das erste, gleich über dem Erdgeschoss, ist breiter als die anderen. Und es zeigt nach Osten. Genau auf die Seite, an der das Wärterhaus an den Turm angebaut ist.
+ERZÄHLER: Bob verstand sofort.
+BOB: Das Dach des Wärterhauses! Es liegt direkt unter dem Fenster!
+ERZÄHLER: Sie stiegen die erste Windung der Treppe hinauf. Justus hatte recht. Das Fenster war breiter als die übrigen, ungefähr so breit wie zwei Schulbücher nebeneinander, und etwa doppelt so hoch. Es hatte einen alten, verrosteten Rahmen mit einer milchigen Scheibe, die sich nach innen öffnen ließ, wenn man kräftig genug am Griff rüttelte. Peter rüttelte. Es knirschte, es quietschte, dann sprang der Rahmen auf. Frische, salzige Luft wehte herein.
+SFX: schritte_treppe
+ERZÄHLER: Sie beugten sich hinaus, so weit es ging. Ungefähr zwei Meter unter dem Fenster begann das Dach des Wärterhauses. Es war mit alten Holzschindeln gedeckt, ziemlich steil und an vielen Stellen von grünem Moos überzogen. An seinem unteren Rand verlief eine Regenrinne, und darunter ging es noch einmal gut drei Meter tief hinab auf den steinigen Boden.
+JUSTUS: Das ist zu eng für mich.
+ERZÄHLER: Justus war nicht dick, aber er war eben auch nicht gerade der Schlankste.
+JUSTUS: Und für Bob ist es zu hoch. Er kommt mit seinen kurzen Beinen nicht auf das Dach hinunter, ohne zu springen.
+BOB: Danke, Just.
+ERZÄHLER: Beide sahen Peter an.
+ERZÄHLER: Peter seufzte tief.
+PETER: Ich wusste es. Ich wusste es einfach. Immer ich.
+JUSTUS: Du bist der Sportlichste von uns. Und der Mutigste.
+PETER: Das sagst du immer, wenn du willst, dass ich irgendwo hinaufklettere oder hinunterspringe.
+JUSTUS: Weil es immer stimmt.
+ERZÄHLER: Peter schaute noch einmal hinunter auf das bemooste Dach, dann auf die Steine darunter. Er wischte sich die Hände an der Hose ab.
+PETER: Na gut. Aber wenn ich mir dabei was breche, dann trägst du mich nach Hause, Justus Jonas. Den ganzen Weg.
+ERZÄHLER: Er schob zuerst die Beine durch das Fenster, dann den Bauch. Es war tatsächlich eng. Der rostige Rahmen schabte über seinen Rücken, und einen schrecklichen Moment lang dachte er, er würde stecken bleiben, mit den Beinen draußen in der Luft und dem Kopf drinnen im Turm. Dann rutschte er ein Stück weiter, hielt sich mit beiden Händen am Fensterbrett fest und ließ sich langsam hinab, bis seine Füße das Dach berührten.
+PETER: Ich steh! Ich steh auf dem Dach!
+BOB: Vorsicht! Das Moos ist bestimmt rutschig!
+ERZÄHLER: Bob hatte recht. Peter machte einen vorsichtigen Schritt nach unten, dann noch einen. Die Schindeln knarrten unter seinen Turnschuhen. Er ging in die Hocke, um nicht das Gleichgewicht zu verlieren, und tastete sich Stück für Stück zur Regenrinne hinunter. Ein Windstoß fuhr ihm unter das T-Shirt.
+ERZÄHLER: Dann geschah es. Eine Schindel, morsch vom Alter und vom Salzwasser, brach unter seinem rechten Fuß weg. Peter rutschte. Er versuchte sich festzuhalten, aber seine Finger glitten über das feuchte Moos. Er rutschte schneller, auf dem Bauch, mit den Füßen voran, auf die Dachkante zu.
+BOB: PETER!
+MUSIK: verfolgung
+ERZÄHLER: Im letzten Moment, als seine Beine schon über die Kante ins Leere ragten, bekam Peter die Regenrinne zu fassen. Mit beiden Händen klammerte er sich an das rostige Blech. Die Rinne ächzte. Eine der Halterungen knackte. Aber sie hielt. Peter hing an der Kante des Daches, die Beine in der Luft, drei Meter über dem steinigen Boden.
+JUSTUS: Halt dich fest! Peter, links von dir! Die Regentonne!
+ERZÄHLER: Peter drehte den Kopf. Gleich neben der Hausecke, kaum einen Meter von ihm entfernt, stand eine alte hölzerne Regentonne. Sie war halb voll mit Wasser vom Sturm. Peter hangelte sich an der Rinne entlang, Hand für Hand, das Blech schnitt in seine Finger, bis er über der Tonne hing. Dann ließ er los.
+ERZÄHLER: Er landete mit beiden Füßen auf dem Rand der Tonne, kippte nach hinten und plumpste ins Gras. Die Tonne schwankte, blieb aber stehen. Peter lag auf dem Rücken, blickte in den blauen Himmel und atmete tief durch.
+JUSTUS: Peter!
+ERZÄHLER: Bobs Kopf erschien im Fenster.
+BOB: Peter, bist du okay?
+PETER: Ich glaube schon.
+ERZÄHLER: Peter setzte sich auf. Seine Hände waren aufgeschürft, sein Knie blutete ein bisschen, und sein T-Shirt war grün vom Moos.
+PETER: Ich lebe noch. Glaube ich.
+ERZÄHLER: Er rappelte sich auf und humpelte um den Turm herum zur Tür. Ein schwerer eiserner Riegel war von außen vor die Tür geschoben worden. Er war alt und rostig und musste wohl schon immer dort gewesen sein, damit man den Turm von außen sichern konnte. Peter zog ihn zurück. Die Tür schwang auf, und Justus und Bob stürzten heraus.
+SFX: tuer_auf
+JUSTUS: Gut gemacht, Zweiter.
+ERZÄHLER: Justus klopfte ihm auf die Schulter.
+SFX: klopfen_holz
+JUSTUS: Wirklich sehr gut gemacht.
+PETER: Ich hätte mir beinahe den Hals gebrochen.
+JUSTUS: Aber nur beinahe.
+ERZÄHLER: Bob zog ein Papiertaschentuch aus der Hosentasche, tränkte es mit Wasser aus der Regentonne und tupfte vorsichtig das Blut von Peters Knie. Peter verzog das Gesicht.
+PETER: Au! Das brennt!
+BOB: Das ist Regenwasser, Peter. Das brennt überhaupt nicht.
+PETER: Bei mir brennt es aber.
+JUSTUS: Tante Mathilda wird dir nachher sowieso Jod draufschmieren. Dann weißt du, was Brennen ist.
+ERZÄHLER: Peter stöhnte.
+PETER: Und was sagen wir ihr? Dass uns ein Unbekannter in einem Leuchtturm eingesperrt hat und ich vom Dach gefallen bin? Dann dürfen wir bis zum Ende der Ferien nicht mehr vom Hof.
+JUSTUS: Darüber denken wir nach, wenn es so weit ist. Jetzt haben wir Wichtigeres zu tun.
+ATMO: hof_wind
+ERZÄHLER: Bob war schon um den Turm herumgelaufen und hinüber zum Rand der Landzunge, von wo aus man die Küstenstraße überblicken konnte.
+BOB: Da! Da vorne fährt ein Auto!
+ERZÄHLER: Die anderen rannten zu ihm. Weit entfernt, auf der Straße, die sich in Kurven am Hang entlang nach Süden schlängelte, fuhr ein Wagen in Richtung Rocky Beach. Es war ein Kombi, ein ziemlich alter, kastenförmiger Wagen, dunkelgrün lackiert. Er fuhr schnell, viel zu schnell für die kurvige Straße.
+SFX: auto_weg
+BOB: Das muss er sein. Der hat uns eingeschlossen. Sonst ist hier weit und breit kein anderes Auto.
+PETER: Kannst du das Nummernschild erkennen?
+BOB: Viel zu weit weg.
+ERZÄHLER: Der Kombi erreichte eine scharfe Kurve und bremste. Die Bremslichter leuchteten auf. Aber nur eines. Das linke Bremslicht leuchtete hellrot. Das rechte blieb dunkel.
+SFX: auto_weg
+JUSTUS: Habt ihr das gesehen? Das rechte Rücklicht ist kaputt.
+BOB: Ein dunkelgrüner Kombi mit kaputtem rechtem Rücklicht.
+ERZÄHLER: Bob schrieb es in sein Notizbuch.
+SFX: schreiben
+BOB: Das ist doch schon mal was.
+ERZÄHLER: Dann verschwand der Wagen hinter einem Hügel.
+JUSTUS: Wer auch immer das war, er wollte uns nicht verletzen. Sonst hätte er etwas anderes getan, als nur die Tür zuzumachen. Er wollte uns Angst einjagen. Und er wollte Zeit gewinnen.
+PETER: Zeit wofür?
+JUSTUS: Vielleicht, um etwas wegzuschaffen. Etwas, das er nicht von uns entdecken lassen wollte.
+ATMO: nebel
+ERZÄHLER: Justus drehte sich um und ließ den Blick über das Gelände wandern, über den Turm, das Wärterhaus, die Nebelglocke.
+JUSTUS: Lasst uns noch einmal genau nachsehen. Alles, was anders ist als vorhin.
+ERZÄHLER: Sie suchten das Gelände ab. Am Wärterhaus hatte sich nichts verändert. Auch an der Turmtür nicht. Aber als Bob am Glockenstuhl vorbeiging, blieb er stehen.
+PETER: Justus. Vorhin lagen hier noch Bretter. Da, unter dem Glockenstuhl. Jetzt sind sie verschoben.
+ERZÄHLER: Unter dem hölzernen Gestell, auf dem die Nebelglocke hing, lagen ein paar alte, graue Bretter auf dem Boden. Eines davon lag schief. Darunter war eine Mulde im sandigen Boden zu sehen. Justus hob das Brett vorsichtig an.
+ERZÄHLER: In der Mulde lag ein großer Beutel aus schwarzem, wasserdichtem Stoff, wie ihn Segler benutzen. Justus öffnete den Reißverschluss. Darin lag eine schwere Handlampe mit einem dicken, runden Reflektor und einem Pistolengriff. Daneben ein Ersatzakku und eine runde Scheibe aus rotem Glas, die man offenbar vor die Lampe klemmen konnte.
+BOB: Eine Signallampe. Wie auf einem Schiff.
+JUSTUS: Und wer immer sie benutzt, der will sie wieder benutzen. Sonst hätte er sie mitgenommen.
+PETER: Sollen wir sie mitnehmen? Als Beweis?
+ERZÄHLER: Justus überlegte. Dann schüttelte er den Kopf.
+JUSTUS: Nein. Wenn sie verschwindet, weiß der Besitzer, dass wir ihm auf der Spur sind. Wenn sie hierbleibt, glaubt er, dass wir sie nicht gefunden haben. Und er wird wiederkommen. Und dann ...
+BOB: Dann sind wir da.
+ERZÄHLER: Justus nickte. Er legte die Lampe zurück, zog den Reißverschluss zu und schob das Brett genau so schief zurück, wie es gelegen hatte. Bob notierte sich die Marke der Lampe, die auf dem Griff stand.
+SFX: schreiben
+ERZÄHLER: Sie waren gerade fertig, als sie das Motorengeräusch hörten. Ein großer silberner Geländewagen kam den Schotterweg entlanggefahren und hielt mit knirschenden Reifen direkt vor dem Wärterhaus. Ein Mann stieg aus. Er trug einen hellgrauen Anzug, eine verspiegelte Sonnenbrille und glänzende schwarze Lederschuhe, an denen jetzt der Staub des Schotterwegs klebte. Aus der Beifahrertür stieg eine junge Frau mit einem Klemmbrett.
+ERZÄHLER: Der Mann nahm die Sonnenbrille ab und musterte die drei Jungen mit einem kühlen, unfreundlichen Blick.
+MALONE: Was macht ihr denn hier?
+JUSTUS: Wir sehen uns den Leuchtturm an. Und wer sind Sie, wenn ich fragen darf?
+MALONE: Victor Malone.
+ERZÄHLER: Der Mann sagte es, als müsse jeder diesen Namen kennen.
+MALONE: Und dieses Gelände wird in wenigen Tagen mir gehören. Am Montag stimmt der Stadtrat über den Verkauf ab. Dann wird hier gebaut. Ihr habt hier nichts zu suchen. Das ist gefährlich. Der Turm ist baufällig.
+PETER: Jemand hat uns vorhin im Turm eingeschlossen. Von außen. Mit dem Riegel. Waren Sie das vielleicht?
+ERZÄHLER: Victor Malone hob die Augenbrauen.
+MALONE: Ich? Ich bin gerade erst angekommen, das habt ihr doch gesehen. Wahrscheinlich ist die Tür vom Wind zugefallen.
+JUSTUS: Der Wind schiebt keine Riegel vor.
+MALONE: Dann hat sich jemand einen Spaß mit euch erlaubt. Und das zeigt doch nur, dass ihr hier nicht herumlaufen solltet.
+ERZÄHLER: Malone setzte seine Sonnenbrille wieder auf.
+MALONE: Verschwindet jetzt. Und wenn ich euch hier noch einmal sehe, rufe ich die Polizei.
+ERZÄHLER: Er wandte sich ab und ging mit der jungen Frau zum Turm. Die Frau begann, etwas auf ihr Klemmbrett zu schreiben, während Malone mit dem Arm über das Gelände deutete, als würde er schon sein Hotel vor sich sehen.
+ATMO: hof_wind
+ERZÄHLER: Die drei Detektive holten ihre Fahrräder. Erst als sie wieder oben auf der Küstenstraße waren, sagte Bob.
+BOB: Habt ihr seine Schuhe gesehen? Glänzende Lederschuhe mit glatten Sohlen. Genau wie die zweite Spur im Turm.
+JUSTUS: Ist mir aufgefallen. Aber er fährt einen silbernen Geländewagen. Keinen grünen Kombi.
+PETER: Vielleicht hat er zwei Autos. Reiche Leute haben doch immer mehrere Autos. Oder er hat einen Helfer.
+JUSTUS: Vielleicht.
+ERZÄHLER: Justus trat in die Pedale.
+SFX: fahrrad
+JUSTUS: Wir haben jetzt drei Spuren und noch keine einzige Antwort. Hank Dorsey, der nicht will, dass wir zum Leuchtturm gehen. Victor Malone, der das Gelände kaufen will und Ezra Hollister los sein wollte. Und einen grünen Kombi mit einem kaputten Rücklicht.
+BOB: Und jemanden mit weißen Handschuhen und brauner Tinte.
+PETER: Und eine Signallampe unter einer Nebelglocke.
+ATMO: meer
+ERZÄHLER: Sie radelten schweigend nach Hause. Die Sonne sank schon tiefer und färbte das Meer golden. Als sie sich ein letztes Mal umdrehten, stand der Leuchtturm schwarz vor dem leuchtenden Himmel. Still, dunkel und voller Geheimnisse.
+SFX: fahrrad
+ERZÄHLER: Erst an der Stelle, wo die Küstenstraße wieder hinunter nach Rocky Beach führte, hielt Justus an. Er stellte einen Fuß auf den Boden und wartete, bis die anderen neben ihm standen.
+JUSTUS: Wir sollten morgen getrennt vorgehen. Wir wissen zu wenig. Wir wissen nicht, was Ezra gefunden hat, wir wissen nicht, woher die Münze stammt, und wir wissen nicht, warum sich jemand so sehr für einen alten Leuchtturm interessiert. Bob, du gehst gleich morgen früh in die Bibliothek.
+BOB: Und was soll ich da suchen?
+JUSTUS: Alles über die Münze. Und alles über Schiffe, die bei der Pelikanspitze untergegangen sind. Wenn Ezra wirklich etwas gefunden hat, dann muss es irgendwo hergekommen sein. Und an dieser Küste kommen die meisten alten Dinge aus dem Meer.
+ERZÄHLER: Bob nickte. Seine Augen leuchteten. Recherche war genau sein Fall.
+PETER: Und wir?
+JUSTUS: Wir warten in der Zentrale auf Bob. Und du schonst dein Knie.
+PETER: Das ist der beste Plan, den du je hattest.
+ATMO: aus
+MUSIK: uebergang
